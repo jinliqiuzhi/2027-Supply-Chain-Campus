@@ -1,0 +1,6093 @@
+{
+  "updated": "2026-12-18",
+  "from": "2026-11-19",
+  "jobs": [
+    {
+      "id": 1214073,
+      "title": "口岸操作(J10342)",
+      "company": "中外运集装箱运输有限公司",
+      "brand": "中外运集装箱运输",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=231837691191232528",
+      "status": "open",
+      "cities": [
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "集装箱管理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "管理学"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，国际航运管理专业或相关专业毕业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "日常办公软件",
+        "英语读写、交流能力"
+      ],
+      "posted_at": "2026-12-17T08:58:31",
+      "first_seen_at": "2026-12-17T19:45:14.262866",
+      "last_seen_at": "2026-12-17T19:57:26.594771"
+    },
+    {
+      "id": 1214893,
+      "title": "物流专员-上海",
+      "company": "拓荆科技",
+      "brand": "拓荆科技",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://piotech.zhiye.com/campus/detail?jobAdId=465e3e94-b945-47c7-ad24-133fc477bfee",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": "仓库管理员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "仓储作业流程",
+        "WMS/TMS系统",
+        "办公软件（Excel）"
+      ],
+      "posted_at": "2026-12-17T06:25:03",
+      "first_seen_at": "2026-12-17T21:42:27.004699",
+      "last_seen_at": "2026-12-17T21:43:07.725242"
+    },
+    {
+      "id": 1213159,
+      "title": "数据审核操作岗",
+      "company": "上海中远海运集装箱运输信息服务有限公司",
+      "brand": "上海中远海运集装箱运输信息服务",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Z3BdS1CdukjYjTNt4qwP5Z.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231789606683542816",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流跟单",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "大学本科及以上学历应届毕业生；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 8000,
+      "skills": [
+        "英语读写能力",
+        "计算机软件相关应用能力",
+        "数据分析"
+      ],
+      "posted_at": "2026-12-16T16:00:00",
+      "first_seen_at": "2026-12-17T19:05:37.239927",
+      "last_seen_at": "2026-12-17T19:06:13.992444"
+    },
+    {
+      "id": 1213154,
+      "title": "智能调度岗",
+      "company": "上海泛亚航运有限公司",
+      "brand": "上海泛亚航运",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3sLQEppkFAo1AKa8Liki4Z.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231799704940189546",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "调度员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "交通运输",
+        "物流管理"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，交通运输、物流管理、航线运营、国际航运等相关专业者优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基础数据分析与数据处理能力",
+        "办公工具",
+        "表格整理",
+        "数据比对",
+        "航线规划",
+        "班次优化",
+        "资源统筹",
+        "路径调度",
+        "航运业务全流程",
+        "船舶调度、配载、航线规划等业务场景",
+        "航线排布复盘",
+        "运力优化分析"
+      ],
+      "posted_at": "2026-12-16T16:00:00",
+      "first_seen_at": "2026-12-17T19:05:37.239927",
+      "last_seen_at": "2026-12-17T19:06:27.306489"
+    },
+    {
+      "id": 1211161,
+      "title": "石家庄分中心供应链运营管理",
+      "company": "青岛中远海运物流供应链有限公司",
+      "brand": "青岛中远海运物流供应链",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231680221785359643",
+      "status": "open",
+      "cities": [
+        "石家庄",
+        "青岛",
+        "南昌"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "石家庄"
+        },
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        },
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "南昌"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "金融学类",
+        "物流管理",
+        "物流工程",
+        "供应链管理"
+      ],
+      "graduation_requirement": "境内院校应届毕业生需于2027年8月1日前取得毕业证书、境外院校应届毕业生需于2027年12月31日前取得毕业证书的毕业生;",
+      "major_requirement": "硕士研究生学历;物流管理、物流工程、供应链管理、金融等、国际贸易类相关专业",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "外语听说读写能力",
+        "文字写作水平"
+      ],
+      "posted_at": "2026-12-15T16:00:00",
+      "first_seen_at": "2026-12-16T19:05:36.553475",
+      "last_seen_at": "2026-12-17T19:05:37.239927"
+    },
+    {
+      "id": 1211160,
+      "title": "大宗商品事业部供应链运营管理",
+      "company": "青岛中远海运物流供应链有限公司",
+      "brand": "青岛中远海运物流供应链",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231680570382353701",
+      "status": "open",
+      "cities": [
+        "青岛",
+        "石家庄",
+        "南昌"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        },
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "石家庄"
+        },
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "南昌"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "金融学类",
+        "物流管理",
+        "物流工程",
+        "供应链管理"
+      ],
+      "graduation_requirement": "境内院校应届毕业生需于2027年8月1日前取得毕业证书、境外院校应届毕业生需于2027年12月31日前取得毕业证书的毕业生;",
+      "major_requirement": "物流管理、物流工程、供应链管理、金融等、国际贸易类相关专业",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "外语听说读写能力",
+        "文字写作水平"
+      ],
+      "posted_at": "2026-12-15T16:00:00",
+      "first_seen_at": "2026-12-16T19:05:36.553475",
+      "last_seen_at": "2026-12-17T19:05:37.239927"
+    },
+    {
+      "id": 1211159,
+      "title": "单证操作岗",
+      "company": "青岛中远海运集装箱运输有限公司",
+      "brand": "青岛中远海运集装箱运输",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231674336488981797",
+      "status": "open",
+      "cities": [
+        "青岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "国际经济与贸易",
+        "物流管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "国际经济与贸易、物流管理、外贸英语等相关专业本科及以上学历，在校期间成绩优秀",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "大学英语6级及以上或同等水平",
+        "英语听说读写能力",
+        "office等办公软件应用"
+      ],
+      "posted_at": "2026-12-15T16:00:00",
+      "first_seen_at": "2026-12-16T19:05:36.553475",
+      "last_seen_at": "2026-12-17T19:05:37.239927"
+    },
+    {
+      "id": 1210697,
+      "title": "27届校招-物流岗（国际海运）",
+      "company": "物产中大国际贸易集团有限公司",
+      "brand": "物产中大国际贸易集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/DQrwn2eAylh1nc20r3WRsIH.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://campus.wzgroup.cn/social-recruitment/wzgroup/41923#/job/ee86f97b-5daf-43b1-a608-efdcffd90600",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "水/空/陆运操作",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "海事管理"
+      ],
+      "graduation_requirement": "27届校招-物流岗（国际海运）",
+      "major_requirement": "全日制研究生学历，海事管理、海商法相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "读写英文邮件及基础合同条款",
+        "进出口业务流程及相关法律法规",
+        "办公软件"
+      ],
+      "posted_at": "2026-12-15T09:38:10",
+      "first_seen_at": "2026-12-15T21:20:25.723091",
+      "last_seen_at": "2026-12-17T21:14:29.496279"
+    },
+    {
+      "id": 1210557,
+      "title": "供应链运营BP",
+      "company": "重庆希尔安药业有限公司",
+      "brand": "重庆希尔安药业",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231550905202250922",
+      "status": "open",
+      "cities": [
+        "重庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "重庆",
+          "city": "重庆"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "药学",
+        "供应链管理"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，供应链管理、药学、制药与生物工程等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 12000,
+      "skills": [
+        "业务及数据敏感度",
+        "分析和洞察",
+        "沟通协调能力"
+      ],
+      "posted_at": "2026-12-15T09:31:27",
+      "first_seen_at": "2026-12-15T20:56:57.242570",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1208624,
+      "title": "业务专员岗",
+      "company": "北京中远海运物流供应链有限公司",
+      "brand": "北京中远海运物流供应链",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231543536011445531",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "机械类",
+        "土木工程",
+        "石油工程",
+        "交通运输",
+        "交通工程",
+        "物流工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "硕士研究生学历，工科理科专业，物流工程、交通运输、交通工程、机械类、土木工程、石油工程、化学工程等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "大学英语四级及以上",
+        "英语口语交流沟通能力",
+        "语言和文字表达能力",
+        "Word、Excel、Powerpoint、WPS等办公软件",
+        "普通话标准"
+      ],
+      "posted_at": "2026-12-14T16:00:00",
+      "first_seen_at": "2026-12-15T19:07:57.292978",
+      "last_seen_at": "2026-12-17T19:05:37.239927"
+    },
+    {
+      "id": 1208622,
+      "title": "业务专员岗",
+      "company": "北京中远海运物流供应链有限公司",
+      "brand": "北京中远海运物流供应链",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231545280674137384",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "机械类",
+        "土木工程",
+        "石油工程",
+        "交通工程",
+        "物流工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "硕士研究生学历，工科理科专业, 物流工程、交通工程、机械类、土木工程、石油工程、化学工程等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "大学英语四级及以上",
+        "英语口语交流沟通能力",
+        "语言和文字表达能力",
+        "Word、Excel、Powerpoint、WPS等办公软件",
+        "组织协调能力",
+        "普通话标准"
+      ],
+      "posted_at": "2026-12-14T16:00:00",
+      "first_seen_at": "2026-12-15T19:07:57.292978",
+      "last_seen_at": "2026-12-17T19:05:37.239927"
+    },
+    {
+      "id": 1208344,
+      "title": "物料计划工程师（2027秋招）(J10585)",
+      "company": "深圳市章阁仪器有限公司",
+      "brand": "深圳市章阁仪器",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://swaysure.zhiye.com/campus/detail?jobAdId=7d331937-179f-482b-9f0d-e0f0ed11b4ae",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "物流管理与工程类",
+        "供应链管理"
+      ],
+      "graduation_requirement": "物料计划工程师（2027秋招）(J10585)",
+      "major_requirement": "供应链、物流相关专业，硕士及以上优先。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "各种办公软件",
+        "数据统计分析",
+        "分析归纳整理的能力",
+        "英语CET4以上",
+        "英文听说读写能力"
+      ],
+      "posted_at": "2026-12-14T06:46:02",
+      "first_seen_at": "2026-12-14T22:20:37.441565",
+      "last_seen_at": "2026-12-17T22:10:21.653424"
+    },
+    {
+      "id": 1206228,
+      "title": "伊利2027届校招-供应专训生（冷饮河北）",
+      "company": "伊利股份",
+      "brand": "伊利",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2oaTDL4wmGeA3ZbQYz1OxUR.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://yili.hotjob.cn/wt/yili/web/index?brandCode=1&recruitType=1#postId=538023",
+      "status": "open",
+      "cities": [
+        "保定"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "保定"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "食品/农业"
+      ],
+      "majors": [
+        "食品科学与工程",
+        "工商管理",
+        "物流管理",
+        "采购管理",
+        "供应链管理",
+        "工业工程"
+      ],
+      "graduation_requirement": "伊利2027届校招-供应专训生（冷饮河北）\n本科及以上学历，2027届毕业生；",
+      "major_requirement": "供应链管理、物流管理、采购管理、工业工程、工商管理、食品科学与工程等相关专业优先，专业能力优秀者可放宽；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "CET4及以上（包括雅思、托福等英语等级认证）"
+      ],
+      "posted_at": "2026-12-14T04:45:56",
+      "first_seen_at": "2026-12-14T19:00:59.809065",
+      "last_seen_at": "2026-12-17T19:01:03.049807"
+    },
+    {
+      "id": 1206480,
+      "title": "海务管理",
+      "company": "宝武资源有限公司",
+      "brand": "宝武资源",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Je9Gw2i8Qpz2chDQmuQmx6.ico",
+      "company_tags": [],
+      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=9537848&jobid=174503328",
+      "status": "open",
+      "cities": [
+        "马鞍山"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "马鞍山"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "水/空/陆运操作",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "航海技术",
+        "海事管理"
+      ],
+      "graduation_requirement": "在校生/应届生",
+      "major_requirement": "本科及以上学历，航海技术、海事管理相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生/应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 10000,
+      "skills": [
+        "英语熟练",
+        "英语听说读写能力",
+        "大学生英语四级425分以上（或托福、雅思达到同等水平）"
+      ],
+      "posted_at": "2026-12-14T00:00:00",
+      "first_seen_at": "2026-12-14T19:08:43.046509",
+      "last_seen_at": "2026-12-17T19:08:49.088815"
+    },
+    {
+      "id": 1207928,
+      "title": "管培生",
+      "company": "国药控股苏州市医疗器械有限公司",
+      "brand": "国药控股苏州市医疗器械",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=231366218991277226",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": "仓库管理员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [
+        "药学",
+        "护理学类",
+        "护理学",
+        "物流管理与工程类",
+        "医疗器械与装备工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，护理、医疗设备管理或相关专业优先。\n医疗器械及药学等相关专业、检验专业、物流专业",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 4300,
+      "salary_max": 5000,
+      "skills": [
+        "常用医疗器械与耗材",
+        "计算机操作能力",
+        "沟通协调能力"
+      ],
+      "posted_at": "2026-12-13T16:00:00",
+      "first_seen_at": "2026-12-14T21:16:20.923644",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1205338,
+      "title": "新能源三电物流工程师",
+      "company": "北汽福田汽车股份有限公司",
+      "brand": "北汽集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3mNZc413GN23PAMTQ2ZJEMV.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230926614609794228",
+      "status": "open",
+      "cities": [
+        "潍坊"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "潍坊"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流运营",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 11000,
+      "skills": [
+        "物流方案规划",
+        "物流作业流程设计",
+        "安全作业规范与风险管控机制",
+        "包装方案优化",
+        "配送路径规划",
+        "库存周转效率提升",
+        "信息追溯链路"
+      ],
+      "posted_at": "2026-12-11T02:09:38",
+      "first_seen_at": "2026-12-11T21:04:08.425316",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1205394,
+      "title": "仓储专员(J10052)",
+      "company": "广州虹科电子科技有限公司",
+      "brand": "广州虹科电子科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2kOYxX4ihbL525fijTAZx0v.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230921515107882160",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": "仓库管理员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "物流管理",
+        "供应链管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "供应链管理、物流管理等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "办公软件（电子表格、文字处理等）"
+      ],
+      "posted_at": "2026-12-11T01:18:56",
+      "first_seen_at": "2026-12-11T21:04:08.425316",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1204023,
+      "title": "校招-信息物流工程师（曲阜）",
+      "company": "欧摩威投资（中国）有限公司",
+      "brand": "欧摩威投资",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1nzuafUmPwy3qJCi1MWB4Z.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=8971197&jobid=173662272",
+      "status": "open",
+      "cities": [
+        "济宁"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "济宁"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流运营",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "计算机科学与技术",
+        "软件工程",
+        "信息管理与信息系统",
+        "物流工程"
+      ],
+      "graduation_requirement": "在校生/应届生",
+      "major_requirement": "本科及以上学历，计算机科学与技术、信息管理与信息系统、软件工程、物流工程等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生/应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 4600,
+      "salary_max": 8000,
+      "skills": [
+        "英语四级及以上",
+        "基础英文办公软件",
+        "系统资料读写能力",
+        "计算机基础运维",
+        "ERP/仓储管理系统操作",
+        "数据统计",
+        "信息化管理",
+        "问题排查",
+        "流程优化"
+      ],
+      "posted_at": "2026-12-11T00:00:00",
+      "first_seen_at": "2026-12-11T19:08:01.218692",
+      "last_seen_at": "2026-12-14T19:34:59.881746"
+    },
+    {
+      "id": 1205328,
+      "title": "三副",
+      "company": "温州港集团有限公司",
+      "brand": "温州港集团",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230955531852842273",
+      "status": "open",
+      "cities": [
+        "温州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "温州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "交通/运输",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "航海技术"
+      ],
+      "graduation_requirement": "2027年应届毕业生，大学本科及以上学历、学士及以上学位、专业对口；",
+      "major_requirement": "航海技术等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 12000,
+      "skills": [
+        "海船船员适任证书"
+      ],
+      "posted_at": "2026-12-10T16:00:00",
+      "first_seen_at": "2026-12-11T21:04:08.425316",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1205323,
+      "title": "船舶策划",
+      "company": "温州港集团有限公司",
+      "brand": "温州港集团",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230958451759514907",
+      "status": "open",
+      "cities": [
+        "温州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "温州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "管理学"
+      ],
+      "graduation_requirement": "2027年应届毕业生，大学本科及以上学历、学士及以上学位、专业对口；",
+      "major_requirement": "交通物流、航运管理等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 12000,
+      "skills": [],
+      "posted_at": "2026-12-10T16:00:00",
+      "first_seen_at": "2026-12-11T21:04:08.425316",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1205320,
+      "title": "三管轮",
+      "company": "温州港集团有限公司",
+      "brand": "温州港集团",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230966165017462056",
+      "status": "open",
+      "cities": [
+        "温州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "温州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "交通/运输",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "轮机工程"
+      ],
+      "graduation_requirement": "2027年应届毕业生，大学本科及以上学历、学士及以上学位、专业对口；",
+      "major_requirement": "轮机工程等相关专业.毕业前需通过海船船员适任证书考试:",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 12000,
+      "skills": [
+        "海船船员适任证书"
+      ],
+      "posted_at": "2026-12-10T16:00:00",
+      "first_seen_at": "2026-12-11T21:04:08.425316",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1204428,
+      "title": "货运配载员",
+      "company": "广东省机场管理集团有限公司揭阳潮汕机场公司",
+      "brand": "广东省机场管理集团有限公司揭阳潮汕机场公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lAozV3ab1zv4uKue64yd2yH.png",
+      "company_tags": [],
+      "url": "https://gaazp.gdairport.com:10443/web/position?hiretype=school&id=a42a39a37fa54c6eb8a43d5740dba0bc",
+      "status": "open",
+      "cities": [
+        "揭阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "揭阳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "水/空/陆运操作",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "交通运输类",
+        "物流管理与工程类",
+        "物流管理",
+        "物流工程"
+      ],
+      "graduation_requirement": "面向高等院校应届毕业生，即2026年9月1日至2027年8月31日之间获得毕业证的高校毕业生。",
+      "major_requirement": "物流管理与工程类（物流管理、物流工程等）、交通运输类相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-10T16:00:00",
+      "first_seen_at": "2026-12-11T19:43:50.946488",
+      "last_seen_at": "2026-12-17T20:40:20.648268"
+    },
+    {
+      "id": 1203926,
+      "title": "业务操作岗",
+      "company": "宁波中远海运集装箱运输有限公司",
+      "brand": "宁波中远海运集装箱运输",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2LQnOY4uNr752878NL3oNq2q.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230939901661545760",
+      "status": "open",
+      "cities": [
+        "宁波",
+        "杭州",
+        "绍兴",
+        "金华",
+        "温州",
+        "台州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        },
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        },
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "绍兴"
+        },
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        },
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "温州"
+        },
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "台州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "水/空/陆运操作",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "计算机类",
+        "交通运输",
+        "物流管理"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，计算机、交通运输、物流管理、国际航运、国贸等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "国际海运基础业务知识",
+        "办公软件",
+        "沟通协调能力",
+        "问题处理能力"
+      ],
+      "posted_at": "2026-12-10T16:00:00",
+      "first_seen_at": "2026-12-11T19:05:08.189091",
+      "last_seen_at": "2026-12-17T19:05:37.239927"
+    },
+    {
+      "id": 1203925,
+      "title": "客服单证操作岗",
+      "company": "华南中远海运集装箱运输有限公司",
+      "brand": "华南中远海运集装箱运输",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230947850622604468",
+      "status": "open",
+      "cities": [
+        "南宁",
+        "深圳",
+        "江门",
+        "珠海",
+        "东莞",
+        "惠州",
+        "湛江"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广西",
+          "city": "南宁"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "江门"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "珠海"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "东莞"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "惠州"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "湛江"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流跟单",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "大学本科及以上学历应届毕业生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "office等办公软件"
+      ],
+      "posted_at": "2026-12-10T16:00:00",
+      "first_seen_at": "2026-12-11T19:05:08.189091",
+      "last_seen_at": "2026-12-15T19:07:57.292978"
+    },
+    {
+      "id": 1203868,
+      "title": "生产管培生-供应链方向",
+      "company": "华润三九",
+      "brand": "华润三九",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://runjob.crc.com.cn#/RecruitDetail?id=2131226687252611075&websiteId=2092202183442501634&typeId=A02",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "生物工程",
+        "生物制药"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，生物工程、生物制药等理科生物类相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-10T16:00:00",
+      "first_seen_at": "2026-12-11T19:01:15.570983",
+      "last_seen_at": "2026-12-17T19:07:07.525832"
+    },
+    {
+      "id": 1203339,
+      "title": "27届管培生（跨境PMC方向）(J11070)",
+      "company": "三问家居",
+      "brand": "三问家居",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://sunwin.zhiye.com/campus/detail?jobAdId=7ac31bd9-a6e1-4ba6-a0ac-e6b7c118bc2a",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "市场营销",
+        "供应链管理"
+      ],
+      "graduation_requirement": "27届管培生（跨境PMC方向）(J11070)",
+      "major_requirement": "数据分析、市场营销、供应链等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel",
+        "BI",
+        "Python",
+        "数据分析",
+        "独立搭建数据模型"
+      ],
+      "posted_at": "2026-12-10T07:51:49",
+      "first_seen_at": "2026-12-11T06:12:59.635930",
+      "last_seen_at": "2026-12-17T22:18:22.499135"
+    },
+    {
+      "id": 1203642,
+      "title": "仓库文员",
+      "company": "中国燃气",
+      "brand": "中国燃气",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kG55r2rehey39DbmR4nBJ4D.svg",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://chinagasholdings.zhiye.com/campus/detail?jobAdId=550ee46b-3e60-432b-890e-e433143ca6b3",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": "仓库文员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "统计学",
+        "工商管理",
+        "会计学",
+        "物流管理"
+      ],
+      "graduation_requirement": "应届毕业生，综合素质良好，公司可全程培养，无复杂经验要求",
+      "major_requirement": "本科及以上学历，工商管理、物流管理、统计学、会计学等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生，综合素质良好，公司可全程培养，无复杂经验要求",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "办公软件"
+      ],
+      "posted_at": "2026-12-10T07:10:03",
+      "first_seen_at": "2026-12-11T14:24:56.293050",
+      "last_seen_at": "2026-12-17T20:04:21.987959"
+    },
+    {
+      "id": 1203425,
+      "title": "供应链工程师(J17726)",
+      "company": "先导基电",
+      "brand": "先导基电",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3m5QBu1TaxPF4Ci1mq1bk0ma.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://vital.zhiye.com/campus/detail?jobAdId=8eaadcc1-455f-4095-8ead-4d88b2c2e56d",
+      "status": "open",
+      "cities": [
+        "合肥",
+        "淄博",
+        "徐州",
+        "昆明",
+        "清远"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "合肥"
+        },
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "淄博"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "徐州"
+        },
+        {
+          "country": "CN",
+          "province": "云南",
+          "city": "昆明"
+        },
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "清远"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "机械类",
+        "机械工程",
+        "软件工程"
+      ],
+      "graduation_requirement": "硕士及以上学历，2027 届应届毕业生（2026—2027 届毕业生均可）；",
+      "major_requirement": "光学、机械、电子、软件等相关专业，具备光机电软其中一门扎实的专业知识基础；其他理工科优秀毕业生亦可；",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 12000,
+      "salary_max": 20000,
+      "skills": [
+        "光机电软其中一门扎实的专业知识基础",
+        "英语 CET6 同等水平及以上",
+        "雅思 6.5 分以上"
+      ],
+      "posted_at": "2026-12-10T05:09:19",
+      "first_seen_at": "2026-12-11T07:19:01.596984",
+      "last_seen_at": "2026-12-17T22:09:32.760175"
+    },
+    {
+      "id": 1203813,
+      "title": "仓储物流培训生(J12274)",
+      "company": "飞速创新",
+      "brand": "飞速创新",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44eZQY477CeO40onlZ2P6o2c.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://feisu.zhiye.com/campus/detail?jobAdId=7a3e1eb0-deb0-45e2-a777-f26c20f67c28",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": "配/理/拣/发货",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 1,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "物流管理与工程类",
+        "物流管理",
+        "供应链管理",
+        "工业工程"
+      ],
+      "graduation_requirement": "学历专业：大专及以上，2025/2026 届优先；物流、供应链、仓储、工业工程等相关专业优先。",
+      "major_requirement": "物流、供应链、仓储、工业工程等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "lt1",
+      "experience_requirement": "0~1 年",
+      "graduation_years": [
+        2025,
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 4800,
+      "salary_max": 6000,
+      "skills": [
+        "入库",
+        "出库",
+        "盘点",
+        "库位概念",
+        "SOP 作业",
+        "6S",
+        "Excel",
+        "数据登记与简单统计"
+      ],
+      "posted_at": "2026-12-10T03:40:53",
+      "first_seen_at": "2026-12-11T18:03:57.170508",
+      "last_seen_at": "2026-12-17T20:50:36.174018"
+    },
+    {
+      "id": 1203641,
+      "title": "仓库文员（武汉应届毕业生）",
+      "company": "深圳市壹品慧生活供应链有限公司",
+      "brand": "深圳市壹品慧生活供应链",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kG55r2rehey39DbmR4nBJ4D.svg",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://chinagasholdings.zhiye.com/campus/detail?jobAdId=14d1f4ca-5b55-4eb1-8222-3d0fea41f0a5",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": "仓库文员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "统计学",
+        "工商管理",
+        "会计学",
+        "物流管理"
+      ],
+      "graduation_requirement": "仓库文员（武汉应届毕业生）\n1、应届毕业生，综合素质良好，公司可全程培养，无复杂经验要求；",
+      "major_requirement": "本科及以上学历，工商管理、物流管理、统计学、会计学等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生，综合素质良好，公司可全程培养，无复杂经验要求",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "办公软件"
+      ],
+      "posted_at": "2026-12-10T03:33:06",
+      "first_seen_at": "2026-12-11T14:24:56.293050",
+      "last_seen_at": "2026-12-17T20:04:21.987959"
+    },
+    {
+      "id": 1201972,
+      "title": "燃料公司-海船轮机",
+      "company": "上海电力股份有限公司",
+      "brand": "上海电力",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2WMS1Z1WGuOb4ClO4uXE2U.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230781957124916354",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "交通/运输",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "轮机工程"
+      ],
+      "graduation_requirement": "2027 年应届毕业生；",
+      "major_requirement": "轮机工程及相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-10T02:11:01",
+      "first_seen_at": "2026-12-10T19:30:51.840929",
+      "last_seen_at": "2026-12-17T19:23:05.622562"
+    },
+    {
+      "id": 1201975,
+      "title": "燃料公司-海船驾驶",
+      "company": "上海电力股份有限公司",
+      "brand": "上海电力",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2WMS1Z1WGuOb4ClO4uXE2U.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230781445352723478",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "交通/运输",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "航海技术"
+      ],
+      "graduation_requirement": "2027 年应届毕业生；",
+      "major_requirement": "航海技术相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-10T01:56:19",
+      "first_seen_at": "2026-12-10T19:30:51.840929",
+      "last_seen_at": "2026-12-17T19:23:05.622562"
+    },
+    {
+      "id": 1201952,
+      "title": "燃料公司-海船驾驶",
+      "company": "上海电力股份有限公司",
+      "brand": "上海电力",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2WMS1Z1WGuOb4ClO4uXE2U.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230781445352723478",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "交通/运输",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "航海技术"
+      ],
+      "graduation_requirement": "2027 年应届毕业生；",
+      "major_requirement": "航海技术相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-10T01:56:19",
+      "first_seen_at": "2026-12-10T19:29:18.823184",
+      "last_seen_at": "2026-12-17T19:20:44.698512"
+    },
+    {
+      "id": 1200898,
+      "title": "物流操作(J10335)",
+      "company": "中外运集装箱运输有限公司",
+      "brand": "中外运集装箱运输",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230651691706352568",
+      "status": "open",
+      "cities": [
+        "青岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "水/空/陆运操作",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "物流管理",
+        "供应链管理"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，专业不限；物流管理、供应链管理、国际物流、国际贸易等专业优先；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "语言表达能力与沟通技巧",
+        "英语4级",
+        "读写熟练",
+        "计算机基础知识",
+        "现代办公软件"
+      ],
+      "posted_at": "2026-12-09T04:37:56",
+      "first_seen_at": "2026-12-09T21:07:16.011474",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1200909,
+      "title": "多式联运(J10334)",
+      "company": "中外运集装箱运输有限公司",
+      "brand": "中外运集装箱运输",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230650711698834356",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流运营",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "经济学",
+        "交通运输",
+        "工商管理",
+        "物流管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，交通运输/物流管理/工商管理/经济学相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "多式联运基本概念、主要运输方式特点及常见业务场景",
+        "铁路货运、港口集疏运、公路甩挂等基础运作逻辑",
+        "公文写作能力",
+        "信息整合能力",
+        "Office办公软件",
+        "Excel数据处理",
+        "PPT汇报制作",
+        "英语能力",
+        "英语书面与口头表达能力"
+      ],
+      "posted_at": "2026-12-09T04:28:06",
+      "first_seen_at": "2026-12-09T21:07:16.011474",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1200890,
+      "title": "多式联运(J10331)",
+      "company": "中外运集装箱运输有限公司",
+      "brand": "中外运集装箱运输",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230649277968286644",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "经济学",
+        "交通运输",
+        "工商管理",
+        "物流管理"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科及以上学历，交通运输/物流管理/工商管理/经济学相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "多式联运基本概念、主要运输方式特点及常见业务场景",
+        "铁路货运、港口集疏运、公路甩挂等基础运作逻辑",
+        "公文写作能力",
+        "信息整合能力",
+        "Office办公软件",
+        "Excel数据处理",
+        "PPT汇报制作",
+        "材料起草",
+        "图表制作",
+        "数据可视化呈现",
+        "英语能力",
+        "书面与口头表达能力",
+        "商务沟通",
+        "合同谈判",
+        "文件起草",
+        "跨文化协作"
+      ],
+      "posted_at": "2026-12-09T04:14:15",
+      "first_seen_at": "2026-12-09T21:07:16.011474",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1200867,
+      "title": "航线管理(J10329)",
+      "company": "中外运集装箱运输有限公司",
+      "brand": "中外运集装箱运输",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230648268030215096",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "水/空/陆运操作",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "管理科学与工程类",
+        "物流管理与工程类",
+        "物流管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，国际航运/物流/经济/管理/外贸等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "日常办公软件",
+        "各项分析软件和工具",
+        "航运相关知识",
+        "收集、分析与航运市场有关信息的能力",
+        "撰写专项汇报材料",
+        "英语或者其他外语读写、交流能力"
+      ],
+      "posted_at": "2026-12-09T04:03:41",
+      "first_seen_at": "2026-12-09T21:07:16.011474",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1200864,
+      "title": "国际物流外贸业务专员-西班牙/语葡萄牙语/越南语/柬埔寨语",
+      "company": "信风（宁波）海运物流有限公司",
+      "brand": "信风海运物流",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/tXWjrdKHNb41QUaRsmETi.svg",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230630107666973622",
+      "status": "open",
+      "cities": [
+        "大连"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "辽宁",
+          "city": "大连"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流跟单",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 9000,
+      "skills": [
+        "西班牙语",
+        "葡萄牙语",
+        "越南语",
+        "柬埔寨语",
+        "柬埔寨文邮件与单证处理能力"
+      ],
+      "posted_at": "2026-12-09T01:04:06",
+      "first_seen_at": "2026-12-09T21:07:16.011474",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1199072,
+      "title": "【中国】总经办-监控调度管培生",
+      "company": "极兔速递",
+      "brand": "极兔速递",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://jtexpress.jobs.feishu.cn/478610/position/7717109530437962010/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流运营",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "物流管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，物流管理相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "办公软件",
+        "基础数据统计",
+        "沟通协调能力"
+      ],
+      "posted_at": "2026-12-08T17:35:01.084000",
+      "first_seen_at": "2026-12-09T19:20:12.189640",
+      "last_seen_at": "2026-12-17T19:13:18.637104"
+    },
+    {
+      "id": 1200750,
+      "title": "冷运运营服务支持",
+      "company": "顺丰",
+      "brand": "顺丰",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sGRLy2BJ7hf1xKdLW4byA9u.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://crs-k8.sf-express.com/recruitcenter?role=3#/positionDetail/118249?jobId=74465",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流运营",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": 1,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "物流管理",
+        "供应链管理"
+      ],
+      "graduation_requirement": "2.具备1年以下相关工作经验，欢迎学习能力强、执行力高的应届毕业生投递；",
+      "major_requirement": "物流管理、供应链或食品工程等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "lt1",
+      "experience_requirement": "具备1年以下相关工作经验，欢迎学习能力强、执行力高的应届毕业生投递",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel",
+        "Word",
+        "数据敏感度与分析能力"
+      ],
+      "posted_at": "2026-12-08T16:00:00",
+      "first_seen_at": "2026-12-09T21:01:42.184558",
+      "last_seen_at": "2026-12-17T21:00:22.524202"
+    },
+    {
+      "id": 1197164,
+      "title": "四川三江新能源供应链科技有限责任公司-业务支持专员-A000GA",
+      "company": "宜宾人才发展集团有限公司",
+      "brand": "宜宾人才发展集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=230542619854312257",
+      "status": "open",
+      "cities": [
+        "宜宾"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "宜宾"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届应届毕业生；2025届和2026届毕业未就业的毕业生（需提供无社保缴纳证明）。",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "经验不限",
+      "graduation_years": [
+        2027,
+        2025,
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-08T12:00:00",
+      "first_seen_at": "2026-12-08T19:35:03.126673",
+      "last_seen_at": "2026-12-17T19:22:31.268164"
+    },
+    {
+      "id": 1196500,
+      "title": "集配管理（集配管理）【江苏镇江】",
+      "company": "沪东重机有限公司",
+      "brand": "沪东重机",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1D9wqO2qa5wE28JJ263V1lo.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230514161266725697",
+      "status": "open",
+      "cities": [
+        "镇江"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "镇江"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": "仓库主管/经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "能源与动力工程",
+        "物流管理"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "物流管理、能源与动力、机械制造等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 12000,
+      "salary_max": 15000,
+      "skills": [
+        "OFFICE、CAD等办公软件"
+      ],
+      "posted_at": "2026-12-08T05:52:24",
+      "first_seen_at": "2026-12-08T19:08:19.501288",
+      "last_seen_at": "2026-12-17T19:06:49.951448"
+    },
+    {
+      "id": 1196501,
+      "title": "集配管理（集配管理）【上海临港】",
+      "company": "沪东重机有限公司",
+      "brand": "沪东重机",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1D9wqO2qa5wE28JJ263V1lo.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230514128551150523",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流运营",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "能源与动力工程",
+        "物流管理"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "物流管理、能源与动力、机械制造等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 15000,
+      "salary_max": 18000,
+      "skills": [
+        "OFFICE",
+        "CAD"
+      ],
+      "posted_at": "2026-12-08T05:52:04",
+      "first_seen_at": "2026-12-08T19:08:19.501288",
+      "last_seen_at": "2026-12-17T19:06:49.951448"
+    },
+    {
+      "id": 1196509,
+      "title": "集配管理（集配管理）【上海临港】",
+      "company": "沪东重机有限公司",
+      "brand": "沪东重机",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1D9wqO2qa5wE28JJ263V1lo.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230513600672830273",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": "仓库主管/经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "能源与动力工程",
+        "物流管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "物流管理、能源与动力、机械制造等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 15000,
+      "salary_max": 18000,
+      "skills": [
+        "OFFICE",
+        "CAD"
+      ],
+      "posted_at": "2026-12-08T05:46:49",
+      "first_seen_at": "2026-12-08T19:08:19.501288",
+      "last_seen_at": "2026-12-17T19:06:49.951448"
+    },
+    {
+      "id": 1196906,
+      "title": "计划专员(J12270)",
+      "company": "飞速创新",
+      "brand": "飞速创新",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/44eZQY477CeO40onlZ2P6o2c.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://feisu.zhiye.com/campus/detail?jobAdId=97f83327-0bc3-446b-a2fd-eb40536a718b",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "数学类",
+        "统计学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，有数理知识背景，数学专业、统计学专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 8000,
+      "skills": [
+        "Excel",
+        "英语4级"
+      ],
+      "posted_at": "2026-12-08T03:25:02",
+      "first_seen_at": "2026-12-08T19:26:59.373945",
+      "last_seen_at": "2026-12-17T20:50:36.174018"
+    },
+    {
+      "id": 1198403,
+      "title": "备件支持",
+      "company": "徐工机械",
+      "brand": "徐工",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/5tEN64gRRbP1pqmBu41cWCl.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/xcmg/148091#/job/63848442-3f24-4ecd-8ab4-b1b253a36b4a",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "机械工程",
+        "电气类",
+        "物流管理",
+        "工业工程"
+      ],
+      "graduation_requirement": "本科及以上学历，机械、电气、物流管理、工业工程等相关专业应届毕业生；",
+      "major_requirement": "机械、电气、物流管理、工业工程等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "备件管理及售后服务基本流程",
+        "Excel等办公软件",
+        "数据整理与系统操作能力",
+        "英语四级"
+      ],
+      "posted_at": "2026-12-08T01:02:39",
+      "first_seen_at": "2026-12-08T20:49:57.257777",
+      "last_seen_at": "2026-12-17T20:50:05.061015"
+    },
+    {
+      "id": 1197376,
+      "title": "【探索者】备件中心仓业务专员/主管",
+      "company": "小鹏汽车",
+      "brand": "小鹏汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://xiaopeng.jobs.feishu.cn/index/position/7716841665735461162/detail",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流运营",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "统计学类",
+        "工商管理类",
+        "会计学",
+        "物流管理与工程类",
+        "物流管理"
+      ],
+      "graduation_requirement": "具备一定的组织协调能力，应届生专业成绩优秀，且有从事组织班级、社团活动、企业实习经验优先；",
+      "major_requirement": "本科及以上学历，汽车类、物流管理类、工商管理类、统计学类、会计类等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "组织协调能力",
+        "沟通表达能力",
+        "数据分析能力",
+        "商务处理",
+        "办公软件"
+      ],
+      "posted_at": "2026-12-08T00:13:14.825000",
+      "first_seen_at": "2026-12-08T19:49:53.208321",
+      "last_seen_at": "2026-12-17T19:32:20.291023"
+    },
+    {
+      "id": 1194909,
+      "title": "存货管理助理工程师",
+      "company": "徐州徐工基础工程机械有限公司",
+      "brand": "徐州徐工基础工程机械",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/5tEN64gRRbP1pqmBu41cWCl.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/xcmg/148091#/job/462c35e9-334f-4009-bf37-f6488a6a1908",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "工商管理",
+        "会计学",
+        "物流管理",
+        "供应链管理"
+      ],
+      "graduation_requirement": "本科及以上学历，物流管理、供应链管理、工商管理、会计学等相关专业应届毕业生；",
+      "major_requirement": "本科及以上学历，物流管理、供应链管理、工商管理、会计学等相关专业应届毕业生；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "存货管理及供应链基本流程",
+        "Excel等办公软件",
+        "基础的数据统计与分析能力",
+        "英语四级"
+      ],
+      "posted_at": "2026-12-07T07:42:11",
+      "first_seen_at": "2026-12-07T19:38:06.430427",
+      "last_seen_at": "2026-12-17T20:50:05.061015"
+    },
+    {
+      "id": 1194886,
+      "title": "供应链管培生（牛皮方向）",
+      "company": "源氏木语",
+      "brand": "源氏木语",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/8xyS6xJnYd2UgPN517AOdW.png",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/campus-recruitment/yeswood/142521#/job/36e93ddd-dca0-4e33-8e7d-44d62d2c7b9a",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "轻化工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "学历专业：本科及以上；轻化工程（皮革方向）优先，皮革工程、皮革化学与工程、高分子材料（皮革相关方向）同等欢迎。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-07T07:00:40",
+      "first_seen_at": "2026-12-07T19:36:12.178166",
+      "last_seen_at": "2026-12-17T20:59:08.033615"
+    },
+    {
+      "id": 1194416,
+      "title": "供应链管培生（牛皮方向）",
+      "company": "源氏木语",
+      "brand": "源氏木语",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/8xyS6xJnYd2UgPN517AOdW.png",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/campus-recruitment/yeswood/142521#/job/36e93ddd-dca0-4e33-8e7d-44d62d2c7b9a",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "轻化工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "学历专业：本科及以上；轻化工程（皮革方向）优先，皮革工程、皮革化学与工程、高分子材料（皮革相关方向）同等欢迎。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-07T07:00:40",
+      "first_seen_at": "2026-12-07T19:12:00.568957",
+      "last_seen_at": "2026-12-17T20:51:28.781145"
+    },
+    {
+      "id": 1195902,
+      "title": "仓储管理工程师",
+      "company": "杭州天扬机械有限公司",
+      "brand": "杭州天扬机械",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230361656020960081",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": "仓库主管/经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [
+        "6S管理",
+        "项目管理"
+      ],
+      "posted_at": "2026-12-07T04:37:11",
+      "first_seen_at": "2026-12-07T20:58:51.873400",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1195659,
+      "title": "物控管理师(J10868)",
+      "company": "华硕电脑",
+      "brand": "华硕电脑",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lxpflR4IlH2JSQgKApQuP.png",
+      "company_tags": [
+        "foreign",
+        "listed"
+      ],
+      "url": "https://asustek.zhiye.com/campus/detail?jobAdId=dacea852-00ae-449b-bbd5-067faad1e92b",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "供应链管理"
+      ],
+      "graduation_requirement": "27届需提前实习",
+      "major_requirement": "供应链相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "ERP",
+        "Office办公软件",
+        "国际贸易中相关条款",
+        "进出口/关务实务",
+        "数据敏感度",
+        "英文读写能力"
+      ],
+      "posted_at": "2026-12-07T01:20:42",
+      "first_seen_at": "2026-12-07T20:45:56.855761",
+      "last_seen_at": "2026-12-17T19:26:20.812488"
+    },
+    {
+      "id": 1195819,
+      "title": "粮食供应链管理储备干部",
+      "company": "内蒙古正大农业有限公司",
+      "brand": "内蒙古正大农业",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4kwAIY1zYniy4cmbz230VTg6.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230372518211355481",
+      "status": "open",
+      "cities": [
+        "呼和浩特"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "内蒙古",
+          "city": "呼和浩特"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "粮食工程",
+        "农学",
+        "物流管理与工程类",
+        "供应链管理"
+      ],
+      "graduation_requirement": "欢迎应届毕业生",
+      "major_requirement": "本科及以上学历，农学、粮食工程、物流/供应链管理、经济管理、财会等专业优先；欢迎应届毕业生。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 10000,
+      "skills": [
+        "行业认知",
+        "经营与数据意识",
+        "沟通协调",
+        "风险与合规"
+      ],
+      "posted_at": "2026-12-06T16:00:00",
+      "first_seen_at": "2026-12-07T20:58:51.873400",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1195921,
+      "title": "行车组织工程师",
+      "company": "黄山中铁轨道旅游开发有限公司",
+      "brand": "黄山中铁轨道旅游开发",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=230130466286469975",
+      "status": "open",
+      "cities": [
+        "黄山"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "黄山"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "交通/运输",
+      "category_l3": "运输经理/主管",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "交通运输"
+      ],
+      "graduation_requirement": "2026届、2027届全日制大学本科及以上应届毕业生，并取得毕业证、学位证等证书；",
+      "major_requirement": "交通运输、轨道交通运输、交通运输工程、交通运输规划与管理等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-05T14:19:01",
+      "first_seen_at": "2026-12-07T20:58:51.873400",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1193172,
+      "title": "27届校园招聘-签派学员（重庆）(J11383)",
+      "company": "华夏航空",
+      "brand": "华夏航空",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://hxhk.zhiye.com/campus/detail?jobAdId=4414699d-27af-41ef-94c5-1395954f8cc0",
+      "status": "open",
+      "cities": [
+        "重庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "重庆",
+          "city": "重庆"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "交通/运输",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "交通运输"
+      ],
+      "graduation_requirement": "27届校园招聘-签派学员（重庆）(J11383)\n全日制本科及以上学历，2027届应届毕业生，毕业时间为2026年9月至2027年7月。",
+      "major_requirement": "民航院校交通运输专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "CET-6级425分及以上",
+        "民航1000学时飞行签派员培训结业合格证",
+        "运行体系的评估能力",
+        "洞察影响公司航班运行的隐患",
+        "与公司外部各保障、协作单位的协调能力"
+      ],
+      "posted_at": "2026-12-04T02:10:47",
+      "first_seen_at": "2026-12-04T20:55:43.887901",
+      "last_seen_at": "2026-12-10T03:24:34.029750"
+    },
+    {
+      "id": 1191743,
+      "title": "集装箱理货岗",
+      "company": "中联理货有限公司",
+      "brand": "中联理货",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229935954163401569",
+      "status": "open",
+      "cities": [
+        "苏州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "苏州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "集装箱管理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基础英语能力",
+        "各类Windows操作系统",
+        "Office系列办公软件"
+      ],
+      "posted_at": "2026-12-03T16:00:00",
+      "first_seen_at": "2026-12-04T19:05:21.239170",
+      "last_seen_at": "2026-12-17T19:05:37.239927"
+    },
+    {
+      "id": 1186817,
+      "title": "操作培训生(计划/现场-控制/闸口)(J34501)",
+      "company": "招商局港口（华南）营运中心",
+      "brand": "招商局港口营运中心",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://cmhk.zhiye.com/social/detail?jobAdId=96cbae93-49fa-4965-86da-09c8a24c8789",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "水/空/陆运操作",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [
+        "交通运输"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业不限，交通运输、港口与航运业务管理等相关专业优先；",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 8000,
+      "skills": [
+        "英语听说读写能力",
+        "CET-4或同等能力以上",
+        "MS Office办公软件",
+        "沟通协调能力",
+        "应急处置能力"
+      ],
+      "posted_at": "2026-12-03T01:02:56",
+      "first_seen_at": "2026-12-03T17:08:53.613567",
+      "last_seen_at": "2026-12-17T20:09:13.944757"
+    },
+    {
+      "id": 1188927,
+      "title": "质量运营储备（校招）",
+      "company": "海南顺丰速运有限公司",
+      "brand": "海南顺丰速运",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sZcTl2QVngC3GcHfKB3GEi.svg",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229621590055194613",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流运营",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "数学类",
+        "计算机类",
+        "交通运输类",
+        "物流管理与工程类"
+      ],
+      "graduation_requirement": "2027届应届本科毕业生及以上学历；",
+      "major_requirement": "专业：物流管理与工程类、交通运输类、工程类、数学、计算机等理工科专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 9000,
+      "skills": [
+        "逻辑分析能力",
+        "沟通协调、解决问题的能力",
+        "英语四级及以上"
+      ],
+      "posted_at": "2026-12-02T11:19:01",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1188925,
+      "title": "调度储备（校招）",
+      "company": "海南顺丰速运有限公司",
+      "brand": "海南顺丰速运",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sZcTl2QVngC3GcHfKB3GEi.svg",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229621722611974172",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "调度员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "数学类",
+        "计算机类",
+        "交通运输类",
+        "物流管理与工程类"
+      ],
+      "graduation_requirement": "2027届应届本科毕业生及以上学历",
+      "major_requirement": "专业：物流管理与工程类、交通运输类、工程类、数学、计算机等理工科专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 9000,
+      "skills": [
+        "数理逻辑分析能力",
+        "英语四级"
+      ],
+      "posted_at": "2026-12-02T11:12:09",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1188908,
+      "title": "网点负责人（校招）",
+      "company": "海南顺丰速运有限公司",
+      "brand": "海南顺丰速运",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sZcTl2QVngC3GcHfKB3GEi.svg",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229622993502867449",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "配送站长",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "经济学类",
+        "管理学",
+        "市场营销",
+        "物流管理与工程类"
+      ],
+      "graduation_requirement": "2027届应届本科生及以上学历",
+      "major_requirement": "物流类、市场营销类、经济学类、管理学类等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 9000,
+      "skills": [
+        "Office办公软件",
+        "英语四级"
+      ],
+      "posted_at": "2026-12-02T10:41:45",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1188909,
+      "title": "中场负责人（校招）",
+      "company": "海南顺丰速运有限公司",
+      "brand": "海南顺丰速运",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sZcTl2QVngC3GcHfKB3GEi.svg",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229622685691285495",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "机械工程",
+        "自动化",
+        "物流管理",
+        "物流工程",
+        "工业工程"
+      ],
+      "graduation_requirement": "2027届应届本科毕业生及以上学历，工业工程、物流工程、自动化、机械工程、物流管理、企业管理等相关专业；",
+      "major_requirement": "2027届应届本科毕业生及以上学历，工业工程、物流工程、自动化、机械工程、物流管理、企业管理等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 9000,
+      "skills": [
+        "英语四级"
+      ],
+      "posted_at": "2026-12-02T09:58:34",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1188598,
+      "title": "仓管",
+      "company": "中旅投资-宁波澜湾酒店商业管理有限公司",
+      "brand": "中国旅游集团",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229660667261485071",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": "仓库管理员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "电脑基础操作"
+      ],
+      "posted_at": "2026-12-02T08:30:00",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1191211,
+      "title": "外运华南-珠东区域营运中心-外勤专员（2027届秋招）(J34495)",
+      "company": "中国外运",
+      "brand": "中国外运",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://sinotrans.zhiye.com/campus/detail?jobAdId=99717560-def9-4531-9a16-b265b086db40",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "水/空/陆运操作",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "国际经济与贸易",
+        "英语",
+        "海事管理",
+        "物流管理"
+      ],
+      "graduation_requirement": "外运华南-珠东区域营运中心-外勤专员（2027届秋招）(J34495)",
+      "major_requirement": "大学本科或以上学历，英语、国际经济与贸易、物流管理、海事等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 8000,
+      "skills": [
+        "船代行业",
+        "物流、英语相关专业知识",
+        "大学英语四级",
+        "英语听、说、读、写能力",
+        "office等办公软件",
+        "计算机操作"
+      ],
+      "posted_at": "2026-12-02T07:08:58",
+      "first_seen_at": "2026-12-03T19:26:49.567085",
+      "last_seen_at": "2026-12-17T22:02:41.432832"
+    },
+    {
+      "id": 1188907,
+      "title": "经营管理岗（网点负责人-校招）",
+      "company": "海南顺丰速运有限公司",
+      "brand": "海南顺丰速运",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2sZcTl2QVngC3GcHfKB3GEi.svg",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229624843157377018",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "配送站长",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "经济学",
+        "管理学",
+        "物流管理与工程类"
+      ],
+      "graduation_requirement": "经营管理岗（网点负责人-校招）\n2026届应届本科毕业生及以上学历；",
+      "major_requirement": "物流类、市场销售类、经济学、管理学等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 9000,
+      "skills": [
+        "Office办公软件"
+      ],
+      "posted_at": "2026-12-02T06:59:03",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1188607,
+      "title": "码头作业策划与组织",
+      "company": "宁波梅东集装箱码头有限公司",
+      "brand": "宁波梅东集装箱码头",
+      "company_logo_url": "https://heihe.17biao.com/favicon.ico",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=229609088814678166",
+      "status": "open",
+      "cities": [
+        "宁波"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "集装箱管理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "交通运输",
+        "交通管理",
+        "物流工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "专业范围：港口物流、物流工程、交通管理、交通运输、集装箱运输管理等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 9000,
+      "salary_max": 12000,
+      "skills": [],
+      "posted_at": "2026-12-02T00:00:59",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1187055,
+      "title": "Operation供应链运营管理（北京）",
+      "company": "文晔领科（上海）投资有限公司",
+      "brand": "文晔领科投资",
+      "company_logo_url": "https://anlogic.com/favicon.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://xyz.51job.com/external/apply.aspx?ctmid=8973960&jobid=174392421",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "国际经济与贸易",
+        "工商管理",
+        "物流管理",
+        "供应链管理",
+        "电子商务"
+      ],
+      "graduation_requirement": "2027届本科或以上学历，物流管理，供应链管理，国际经济与贸易，工商管理，电子商务及语言类专业优先；\n经验要求：在校生/应届生",
+      "major_requirement": "2027届本科或以上学历，物流管理，供应链管理，国际经济与贸易，工商管理，电子商务及语言类专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生/应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 100000,
+      "salary_max": 160000,
+      "skills": [
+        "Excel",
+        "英语良好"
+      ],
+      "posted_at": "2026-12-02T00:00:00",
+      "first_seen_at": "2026-12-03T17:19:36.308611",
+      "last_seen_at": "2026-12-12T20:05:38.932687"
+    },
+    {
+      "id": 1184302,
+      "title": "仓储管理岗",
+      "company": "深圳中远海运智慧供应链有限公司",
+      "brand": "深圳中远海运智慧供应链",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3fvrHf2ImF3F3Udtuf1eG8K3.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229663043468918812",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": "仓库主管/经理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "计算机类",
+        "物流管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "物流管理、法务、计算机等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "谈判能力",
+        "风险管控意识",
+        "使用电脑",
+        "Excel、Word 等办公软件",
+        "文件整理和档案管理意识"
+      ],
+      "posted_at": "2026-12-01T16:00:00",
+      "first_seen_at": "2026-12-03T16:08:04.250065",
+      "last_seen_at": "2026-12-17T19:05:37.239927"
+    },
+    {
+      "id": 1191051,
+      "title": "交付供应管理专员",
+      "company": "三一集团有限公司",
+      "brand": "三一集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://sanycampus.zhiye.com/campus/detail?jobAdId=1a8db536-f8fb-4931-9af4-a5a7f4a0e652",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "管理科学与工程类",
+        "物流管理",
+        "物流工程",
+        "供应链管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "学历与专业：本科及以上学历，物流管理、物流工程、供应链管理、管理类及工科相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "供应链、产销协同、订单履约或物流运输基础知识",
+        "Office",
+        "Excel",
+        "数据整理和分析能力",
+        "需求预测与库存管理",
+        "ERP订单业务逻辑",
+        "车辆调度与运输计划管理",
+        "大学英语四级或六级考试",
+        "英语听说读写能力"
+      ],
+      "posted_at": "2026-12-01T07:30:30",
+      "first_seen_at": "2026-12-03T19:14:58.816270",
+      "last_seen_at": "2026-12-17T21:54:20.511919"
+    },
+    {
+      "id": 1191015,
+      "title": "交付供应管理专员",
+      "company": "三一集团有限公司",
+      "brand": "三一集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3w1kBC1XdTqm3hTQeR327hLH.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://sany.zhiye.com/campus/detail?jobAdId=1a8db536-f8fb-4931-9af4-a5a7f4a0e652",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "管理科学与工程类",
+        "物流管理",
+        "物流工程",
+        "供应链管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，物流管理、物流工程、供应链管理、管理类及工科相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "供应链、产销协同、订单履约或物流运输基础知识",
+        "Office",
+        "Excel",
+        "数据整理和分析能力",
+        "需求预测与库存管理",
+        "ERP订单业务逻辑",
+        "车辆调度与运输计划管理",
+        "大学英语四级或六级",
+        "日常英语听说读写能力"
+      ],
+      "posted_at": "2026-12-01T07:30:30",
+      "first_seen_at": "2026-12-03T19:13:01.434969",
+      "last_seen_at": "2026-12-17T21:50:20.949923"
+    },
+    {
+      "id": 1188521,
+      "title": "储运操作员",
+      "company": "恒力石化（大连）有限公司",
+      "brand": "恒力石化",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229505829227728888",
+      "status": "open",
+      "cities": [
+        "大连"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "辽宁",
+          "city": "大连"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": "仓库管理员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "石油工程",
+        "油气储运工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "大专及以上学历，油气储运、石油工程等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 6500,
+      "skills": [],
+      "posted_at": "2026-12-01T06:55:23",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1189388,
+      "title": "体系仓储专员(J17094)",
+      "company": "翰森制药",
+      "brand": "翰森制药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4bKPNI2GGGXH14vy9u4rjW5S.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://hspharm.zhiye.com/campus/detail?jobAdId=94dd599a-6a9d-4c37-9e0b-ea1fad37fd5f",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": "仓库管理员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "制药工程",
+        "物流管理",
+        "供应链管理"
+      ],
+      "graduation_requirement": "本科及以上学历，物流管理、供应链、制药工程等相关专业优先，应届毕业生",
+      "major_requirement": "本科及以上学历，物流管理、供应链、制药工程等相关专业优先，应届毕业生",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel",
+        "PPT",
+        "办公软件",
+        "数据整理与报表处理能力",
+        "仓储出入库",
+        "库存管理基本逻辑",
+        "英语听说读写能力"
+      ],
+      "posted_at": "2026-12-01T05:51:37",
+      "first_seen_at": "2026-12-03T18:13:19.735495",
+      "last_seen_at": "2026-12-17T21:08:20.182048"
+    },
+    {
+      "id": 1191069,
+      "title": "物流交付专员（风电）",
+      "company": "三一集团有限公司",
+      "brand": "三一集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://sanycampus.zhiye.com/campus/detail?jobAdId=4b88aaa6-13bb-4f38-a80b-65283d24c666",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "英语",
+        "交通运输",
+        "物流管理与工程类",
+        "物流管理",
+        "供应链管理",
+        "工业工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "供应链管理、物流、交通运输、工业工程、国际贸易、工程机械、项目管理、外语（英语/小语种）等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "计划、仓储、运输及订单交付流程",
+        "Excel",
+        "数据分析",
+        "异常协调",
+        "ERP系统操作",
+        "英语六级"
+      ],
+      "posted_at": "2026-12-01T02:06:54",
+      "first_seen_at": "2026-12-03T19:14:58.816270",
+      "last_seen_at": "2026-12-17T21:54:20.511919"
+    },
+    {
+      "id": 1191037,
+      "title": "物流交付专员（风电）",
+      "company": "三一集团有限公司",
+      "brand": "三一集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3w1kBC1XdTqm3hTQeR327hLH.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://sany.zhiye.com/campus/detail?jobAdId=4b88aaa6-13bb-4f38-a80b-65283d24c666",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "英语",
+        "交通运输",
+        "物流管理与工程类",
+        "物流管理",
+        "供应链管理",
+        "工业工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上；供应链管理、物流、交通运输、工业工程、国际贸易、工程机械、项目管理、外语（英语/小语种）等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "计划、仓储、运输及订单交付流程",
+        "Excel",
+        "数据分析",
+        "异常协调",
+        "ERP系统操作能力",
+        "英语六级或同等水平"
+      ],
+      "posted_at": "2026-12-01T02:06:54",
+      "first_seen_at": "2026-12-03T19:13:01.434969",
+      "last_seen_at": "2026-12-17T21:50:20.949923"
+    },
+    {
+      "id": 1187168,
+      "title": "盒马星管培生（物流方向）",
+      "company": "阿里巴巴",
+      "brand": "阿里巴巴",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PqUqJHKy2915gkQT3ERVKD.ico",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://campus-talent.alibaba.com/campus/position/199910280010",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流运营",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "物流管理与工程类",
+        "物流管理",
+        "供应链管理"
+      ],
+      "graduation_requirement": "阿里巴巴2027届应届生",
+      "major_requirement": "本科及以上学历，物流、供应链相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel 等办公软件"
+      ],
+      "posted_at": "2026-11-30T17:56:03",
+      "first_seen_at": "2026-12-03T17:25:52.102500",
+      "last_seen_at": "2026-12-17T19:24:21.031449"
+    },
+    {
+      "id": 1182728,
+      "title": "供应链管理岗",
+      "company": "中建安装集团有限公司东北公司",
+      "brand": "中建安装集团有限公司东北公司",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1BJubV2SjR1X1oBbp4k5woa.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229378841909399545",
+      "status": "open",
+      "cities": [
+        "大连"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "辽宁",
+          "city": "大连"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "材料科学与工程",
+        "供应链管理"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "材料科学与工程、物资供应链管理或建筑安装类工科相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6500,
+      "salary_max": 9500,
+      "skills": [],
+      "posted_at": "2026-11-30T17:53:55",
+      "first_seen_at": "2026-11-30T21:10:18.734486",
+      "last_seen_at": "2026-12-17T19:06:44.006045"
+    },
+    {
+      "id": 1182305,
+      "title": "供应链管理岗",
+      "company": "中建安装集团有限公司东北公司",
+      "brand": "中建安装集团有限公司东北公司",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229378841909399545",
+      "status": "open",
+      "cities": [
+        "大连"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "辽宁",
+          "city": "大连"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "材料科学与工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "材料科学与工程、物资供应链管理或建筑安装类工科相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6500,
+      "salary_max": 9500,
+      "skills": [],
+      "posted_at": "2026-11-30T17:53:55",
+      "first_seen_at": "2026-11-30T20:38:49.374566",
+      "last_seen_at": "2026-12-17T19:19:22.992252"
+    },
+    {
+      "id": 1187173,
+      "title": "盒马星管培生（供应链方向）",
+      "company": "阿里巴巴",
+      "brand": "阿里巴巴",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PqUqJHKy2915gkQT3ERVKD.ico",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://campus-talent.alibaba.com/campus/position/199907700023",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "统计学",
+        "物流管理",
+        "供应链管理",
+        "工业工程"
+      ],
+      "graduation_requirement": "阿里巴巴2027届应届生",
+      "major_requirement": "本科及以上学历，物流管理、供应链管理、工业工程、运筹学、统计学等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析能力",
+        "系统性思考能力",
+        "问题分析能力"
+      ],
+      "posted_at": "2026-11-30T17:46:57",
+      "first_seen_at": "2026-12-03T17:25:52.102500",
+      "last_seen_at": "2026-12-17T19:24:21.031449"
+    },
+    {
+      "id": 1188709,
+      "title": "供应链管培生",
+      "company": "河南省视博电子股份有限公司",
+      "brand": "河南省视博电子",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1cSuHNu1uM73Fc2z22LJOHz.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=229505489992421368",
+      "status": "open",
+      "cities": [
+        "郑州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "郑州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "管理科学与工程类",
+        "物流管理与工程类",
+        "供应链管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士及以上学历，供应链管理、物流、管理类相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 10000,
+      "skills": [
+        "数据分析与逻辑思维能力"
+      ],
+      "posted_at": "2026-11-30T16:00:00",
+      "first_seen_at": "2026-12-03T17:55:16.779765",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1180393,
+      "title": "海运物流管培生-多地可选",
+      "company": "信风（宁波）海运物流有限公司",
+      "brand": "信风海运物流",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/tXWjrdKHNb41QUaRsmETi.svg",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228937461105954805",
+      "status": "open",
+      "cities": [
+        "营口",
+        "无锡",
+        "宁波",
+        "南宁"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "辽宁",
+          "city": "营口"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "无锡"
+        },
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "宁波"
+        },
+        {
+          "country": "CN",
+          "province": "广西",
+          "city": "南宁"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": "本科以上学历，专业不限",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 8500,
+      "skills": [],
+      "posted_at": "2026-11-27T16:49:14",
+      "first_seen_at": "2026-11-30T19:00:18.136778",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1180394,
+      "title": "国际物流专员/经理-俄语/英语",
+      "company": "信风（宁波）海运物流有限公司",
+      "brand": "信风海运物流",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/tXWjrdKHNb41QUaRsmETi.svg",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228935482300436472",
+      "status": "open",
+      "cities": [
+        "营口"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "辽宁",
+          "city": "营口"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "水/空/陆运操作",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 8000,
+      "skills": [
+        "中亚陆运出口报关流程",
+        "国际国内两地换装流程",
+        "国际国内车队资源",
+        "英语/俄语口语",
+        "驾驶技能",
+        "市场开发能力"
+      ],
+      "posted_at": "2026-11-27T16:29:35",
+      "first_seen_at": "2026-11-30T19:00:18.136778",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1180395,
+      "title": "航线运营管培生-总部",
+      "company": "信风（宁波）海运物流有限公司",
+      "brand": "信风海运物流",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/tXWjrdKHNb41QUaRsmETi.svg",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228935401585250298",
+      "status": "open",
+      "cities": [
+        "营口",
+        "厦门",
+        "无锡"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "辽宁",
+          "city": "营口"
+        },
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "厦门"
+        },
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "无锡"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流运营",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "交通运输",
+        "航海技术",
+        "物流工程"
+      ],
+      "graduation_requirement": "学历专业：本科/硕士学历，应届生",
+      "major_requirement": "航海技术、物流工程、交通运输等海运物流相关专业优先，海事类院校优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 10000,
+      "skills": [
+        "英语四级及以上",
+        "基本的英文读写能力",
+        "沟通表达能力"
+      ],
+      "posted_at": "2026-11-27T16:27:41",
+      "first_seen_at": "2026-11-30T19:00:18.136778",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1180633,
+      "title": "供应链物流类",
+      "company": "浙江信汇新材料股份有限公司",
+      "brand": "浙江信汇新材料",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228924206585221112",
+      "status": "open",
+      "cities": [
+        "嘉兴"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "嘉兴"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "工商管理",
+        "物流管理",
+        "供应链管理"
+      ],
+      "graduation_requirement": "2027届本科及以上应届生，物流管理、供应链管理、国际贸易、工商管理等相关专业；",
+      "major_requirement": "物流管理、供应链管理、国际贸易、工商管理等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-27T00:00:00",
+      "first_seen_at": "2026-11-30T19:00:18.136778",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1176129,
+      "title": "外运海外-物流管理-綜合培训生 (2027届）(J34466)",
+      "company": "中国外运海外发展有限公司",
+      "brand": "中国外运海外发展",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://sinotrans.zhiye.com/campus/detail?jobAdId=8824ec72-07e3-4b3a-9aca-899478508cdb",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流专员",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "物流管理"
+      ],
+      "graduation_requirement": "外运海外-物流管理-綜合培训生 (2027届）(J34466)",
+      "major_requirement": "学历专业：全日制本科及以上学历，物流管理、运输工程等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office办公软件",
+        "基础财务软件操作",
+        "英语可作为日常工作及商务谈判语言"
+      ],
+      "posted_at": "2026-11-26T17:28:17",
+      "first_seen_at": "2026-11-26T22:23:00.728773",
+      "last_seen_at": "2026-12-17T22:02:41.432832"
+    },
+    {
+      "id": 1173893,
+      "title": "仓库管理员",
+      "company": "中旅国际-中旅广西德天瀑布旅游开发有限公司",
+      "brand": "中国旅游集团",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228785692094762721",
+      "status": "open",
+      "cities": [
+        "崇左"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广西",
+          "city": "崇左"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": "仓库管理员",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "消费/零售",
+        "食品/农业"
+      ],
+      "majors": [
+        "财务管理",
+        "物流管理"
+      ],
+      "graduation_requirement": "2027届应届毕业生，本科及以上学历，财务管理、物流管理、仓储管理等相关专业优先；\n面试通过后，需在毕业前提前到岗实习，熟悉工作岗位内容。",
+      "major_requirement": "财务管理、物流管理、仓储管理等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Office 基础操作",
+        "台账记录能力"
+      ],
+      "posted_at": "2026-11-26T16:00:00",
+      "first_seen_at": "2026-11-26T19:00:20.963373",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1176065,
+      "title": "订单交付工程师（亚太）(J16787)",
+      "company": "国轩高科",
+      "brand": "国轩高科",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42SP0r2dnamb1XOZ9q1lFiHp.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://gotion.zhiye.com/campus/detail?jobAdId=2c460b73-5021-4217-b39a-2d8e05b79638",
+      "status": "open",
+      "cities": [
+        "上海",
+        "合肥"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "合肥"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流跟单",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "供应链管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，国际贸易、供应链等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "CRM系统",
+        "英语流利，可以作为工作语言"
+      ],
+      "posted_at": "2026-11-26T12:03:39",
+      "first_seen_at": "2026-11-26T22:05:57.164075",
+      "last_seen_at": "2026-12-17T20:40:20.007362"
+    },
+    {
+      "id": 1170297,
+      "title": "国际业务岗（校园招聘）",
+      "company": "安徽江汽物流有限公司",
+      "brand": "安徽江汽物流",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228640452440493797",
+      "status": "open",
+      "cities": [
+        "合肥"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "合肥"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "水/空/陆运操作",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "国际经济与贸易",
+        "俄语",
+        "物流管理"
+      ],
+      "graduation_requirement": "本科应届毕业生",
+      "major_requirement": "国际经济与贸易、俄语、物流管理等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 15000,
+      "skills": [
+        "英语 CET-4 不低于 425 分"
+      ],
+      "posted_at": "2026-11-25T15:38:43",
+      "first_seen_at": "2026-11-25T19:00:17.252539",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1170298,
+      "title": "物流运作专员（校园招聘）",
+      "company": "安徽江汽物流有限公司",
+      "brand": "安徽江汽物流",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228639929981210339",
+      "status": "open",
+      "cities": [
+        "合肥"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "合肥"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流运营",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "车辆工程",
+        "交通工程",
+        "物流管理",
+        "物流工程"
+      ],
+      "graduation_requirement": "本科应届毕业生",
+      "major_requirement": "物流管理、物流工程、车辆工程、交通工程及相关工科专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 10000,
+      "skills": [
+        "英语CET-4不低于480分或CET-6不低于425分",
+        "办公软件",
+        "绘图软件",
+        "数据分析软件"
+      ],
+      "posted_at": "2026-11-25T15:33:31",
+      "first_seen_at": "2026-11-25T19:00:17.252539",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1173139,
+      "title": "国际物流工程师(J16647)",
+      "company": "国轩高科",
+      "brand": "国轩高科",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42SP0r2dnamb1XOZ9q1lFiHp.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://gotion.zhiye.com/campus/detail?jobAdId=b17573d6-7269-47d3-8ff9-05b067d38ce7",
+      "status": "open",
+      "cities": [
+        "上海",
+        "合肥"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        },
+        {
+          "country": "CN",
+          "province": "安徽",
+          "city": "合肥"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "水/空/陆运操作",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "物流管理",
+        "物流工程",
+        "供应链管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，物流管理、物流工程、国际贸易、供应链管理等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语可作为工作语言"
+      ],
+      "posted_at": "2026-11-25T14:55:14",
+      "first_seen_at": "2026-11-25T22:00:57.162722",
+      "last_seen_at": "2026-12-17T20:40:20.007362"
+    },
+    {
+      "id": 1172264,
+      "title": "供应链管理专员",
+      "company": "广州远福汽车供应链有限公司",
+      "brand": "广州远福汽车供应链",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228647139822014180",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "交通运输类",
+        "交通运输"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "大学本科及以上学历，交通运输类航运相关专业优先;",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "国家相关法律法规",
+        "航运市场开发管理专业知识",
+        "商务洽谈能力",
+        "英语交流能力和书写水平",
+        "MS或WPS办公软件"
+      ],
+      "posted_at": "2026-11-25T00:00:00",
+      "first_seen_at": "2026-11-25T20:35:23.919842",
+      "last_seen_at": "2026-12-17T19:05:37.239927"
+    },
+    {
+      "id": 1169817,
+      "title": "【27校招】管培生-供应链管理",
+      "company": "王老吉饮料集团",
+      "brand": "王老吉饮料集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2AwKEb5veKl5iJndIUifj.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://wljhealth1.zhiye.com/campus/detail?jobAdId=b7fdd90a-5515-4015-8b7c-ba2480b1c8a9",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "食品/农业"
+      ],
+      "majors": [
+        "统计学",
+        "工程管理",
+        "物流管理",
+        "供应链管理",
+        "工业工程"
+      ],
+      "graduation_requirement": "【27校招】管培生-供应链管理",
+      "major_requirement": "学历要求：本科及以上学历，供应链管理、物流管理、工程管理、工业工程、统计学等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-24T20:57:22",
+      "first_seen_at": "2026-11-24T23:17:36.584390",
+      "last_seen_at": "2026-12-17T22:23:02.993652"
+    },
+    {
+      "id": 1169528,
+      "title": "中国外运-管理培训生（2027届秋招）(J34417)",
+      "company": "中国外运",
+      "brand": "中国外运",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://sinotrans.zhiye.com/campus/detail?jobAdId=21ad550d-e532-413d-b85f-d0e4dc535097",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "法学",
+        "人工智能",
+        "计算机科学与技术",
+        "数据科学与大数据技术",
+        "交通运输",
+        "安全科学与工程类",
+        "物流管理与工程类",
+        "供应链管理"
+      ],
+      "graduation_requirement": "中国外运-管理培训生（2027届秋招）(J34417)",
+      "major_requirement": "2.硕士研究生及以上学历，供应链管理、物流管理与工程、交通运输、人工智能、计算机科学与技术、数据科学与大数据技术、绿色低碳、法学、安全科学与工程等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语听、说、读、写能力"
+      ],
+      "posted_at": "2026-11-24T16:34:44",
+      "first_seen_at": "2026-11-24T22:23:56.316916",
+      "last_seen_at": "2026-12-17T22:02:41.432832"
+    },
+    {
+      "id": 1169526,
+      "title": "中国外运-管理培训生（海外定向）（2027届秋招）(J34418)",
+      "company": "中国外运",
+      "brand": "中国外运",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://sinotrans.zhiye.com/campus/detail?jobAdId=17e23efb-0ad2-40d5-9393-b350cc9022bf",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": null,
+      "education_min": "master",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "英语",
+        "俄语",
+        "法语",
+        "西班牙语",
+        "阿拉伯语",
+        "法律英语",
+        "葡萄牙语",
+        "交通运输",
+        "物流管理与工程类",
+        "供应链管理"
+      ],
+      "graduation_requirement": "中国外运-管理培训生（海外定向）（2027届秋招）",
+      "major_requirement": "硕士研究生及以上学历，供应链管理、物流管理与工程、交通运输、国际贸易、法律、财务、俄语、法语、阿拉伯语、葡萄牙语、西班牙语、英语等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语听、说、读、写能力"
+      ],
+      "posted_at": "2026-11-24T16:33:45",
+      "first_seen_at": "2026-11-24T22:23:56.316916",
+      "last_seen_at": "2026-12-17T22:02:41.432832"
+    },
+    {
+      "id": 1165789,
+      "title": "骏安供应链科技有限公司押运干部岗",
+      "company": "骏安供应链科技有限公司",
+      "brand": "骏安供应链科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/284cMY3AGVyLxMfiW1kazXl.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://norincogroupzhaopin.zhiye.com/campus/detail?jobAdId=c9b99e02-5867-4ad7-85a5-3ef012957aad",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "调度员",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基本的办公软件",
+        "电脑操作技能"
+      ],
+      "posted_at": "2026-11-23T17:12:55",
+      "first_seen_at": "2026-11-23T21:47:08.709362",
+      "last_seen_at": "2026-12-17T21:56:21.312978"
+    },
+    {
+      "id": 1165297,
+      "title": "保税事业部船员【驾驶方向】",
+      "company": "中石化中海船舶燃料供应有限公司",
+      "brand": "中石化中海船舶燃料供应",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228351666993237128",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "交通/运输",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "航海技术"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "大学本科及以上学历，航海技术专业，具有大学英语四级及以上外语水平；具备航海英语基础，能阅读英文航海资料、操作说明书并进行基本业务沟通。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "海上交通安全法",
+        "海洋环境保护法",
+        "SMS安全管理体系",
+        "船舶驾驶技术",
+        "大学英语四级及以上外语水平",
+        "航海英语基础",
+        "海船船员适任证书",
+        "海船船员培训合格证",
+        "海船船员健康证明",
+        "语言和文字表达能力",
+        "沟通协调能力",
+        "常用办公软件",
+        "船舶相关业务系统"
+      ],
+      "posted_at": "2026-11-23T00:00:00",
+      "first_seen_at": "2026-11-23T20:51:09.890189",
+      "last_seen_at": "2026-12-17T19:05:37.239927"
+    },
+    {
+      "id": 1162700,
+      "title": "仓储助理工程师",
+      "company": "江西华创新材有限公司",
+      "brand": "江西华创新材",
+      "company_logo_url": null,
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=228256616380632222",
+      "status": "open",
+      "cities": [
+        "南昌"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "南昌"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": "专业相关",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-23T00:00:00",
+      "first_seen_at": "2026-11-22T19:00:23.157948",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1162652,
+      "title": "仓管员/仓库管理",
+      "company": "江西鼎乐科技有限公司",
+      "brand": "江西鼎乐科技",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228256603730611358",
+      "status": "open",
+      "cities": [
+        "南昌"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "南昌"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": "仓库文员",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 4000,
+      "salary_max": 5000,
+      "skills": [],
+      "posted_at": "2026-11-23T00:00:00",
+      "first_seen_at": "2026-11-22T19:00:23.157948",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1162629,
+      "title": "物流管理培生",
+      "company": "江西九州通药业有限公司",
+      "brand": "江西九州通药业",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=228256610340834462",
+      "status": "open",
+      "cities": [
+        "南昌"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江西",
+          "city": "南昌"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流运营",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "物流管理",
+        "物流工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "专业要求：物流管理、物流工程专业，本科及以上学历",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 4000,
+      "salary_max": 5000,
+      "skills": [],
+      "posted_at": "2026-11-23T00:00:00",
+      "first_seen_at": "2026-11-22T19:00:23.157948",
+      "last_seen_at": "2026-12-17T19:45:14.262866"
+    },
+    {
+      "id": 1163078,
+      "title": "供应链工程师(J11413)",
+      "company": "绿源集团控股",
+      "brand": "绿源集团控股",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3xVI6xCCPkB2Z7j0A4gd6BT.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://luyuan.zhiye.com/campus/detail?jobAdId=b578c05c-e37c-4f36-a646-53bd0330a9f8",
+      "status": "open",
+      "cities": [
+        "金华"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "金华"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械类",
+        "电气类",
+        "物流管理与工程类",
+        "供应链管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "本科及以上学历，硕士优先，供应链、物流、国际贸易、机械/电气等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语CET-6或同等",
+        "阅读英文业务/技术文件",
+        "Excel",
+        "数据分析意识",
+        "跨部门沟通能力"
+      ],
+      "posted_at": "2026-11-22T20:11:20",
+      "first_seen_at": "2026-11-22T23:36:59.781009",
+      "last_seen_at": "2026-12-17T21:36:23.247848"
+    },
+    {
+      "id": 1161266,
+      "title": "【2027校招】物流仓储工程师",
+      "company": "上海光通信有限公司",
+      "brand": "上海光通信",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/5yF2R1ZmPXg3wsBps3AJ0pA.png",
+      "company_tags": [],
+      "url": "https://app.mokahr.com/campus-recruitment/gtx/102188#/job/9fa6144e-3d9a-42a0-a4fa-5e23c95482cd",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流专员",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "管理科学与工程类",
+        "物流管理与工程类"
+      ],
+      "graduation_requirement": "【2027校招】物流仓储工程师",
+      "major_requirement": "本科及以上学历，物流、外贸、经管、工科类、管理类等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "进出口政策法规",
+        "设备/材料/备件免税及各种进出口知识",
+        "化学品知识",
+        "仓储管理知识",
+        "安全管理知识",
+        "办公软件操作能力"
+      ],
+      "posted_at": "2026-11-20T15:17:39",
+      "first_seen_at": "2026-11-20T22:02:00.288188",
+      "last_seen_at": "2026-12-17T19:26:55.542817"
+    },
+    {
+      "id": 1160493,
+      "title": "【27届校招】海外物流管理培训生（俄罗斯）",
+      "company": "小鹏汽车",
+      "brand": "小鹏汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://xiaopeng.jobs.feishu.cn/campus/position/7710193609942075699/detail",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流运营",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械类",
+        "车辆工程",
+        "物流管理与工程类",
+        "物流管理",
+        "供应链管理"
+      ],
+      "graduation_requirement": "【27届校招】海外物流管理培训生（俄罗斯）\n2027届应届毕业生，本科及以上学历。",
+      "major_requirement": "物流、供应链、国际贸易、关务、机械、车辆工程等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语口语和书面表达能力强",
+        "物流或供应链管理基础",
+        "工厂发运",
+        "海运跟踪",
+        "堆场交接",
+        "库存管理",
+        "Excel 等工具"
+      ],
+      "posted_at": "2026-11-20T11:04:52.274000",
+      "first_seen_at": "2026-11-20T20:56:47.595012",
+      "last_seen_at": "2026-12-17T19:33:19.761820"
+    },
+    {
+      "id": 1160474,
+      "title": "【27届校招】海外物流管理培训生（俄罗斯）",
+      "company": "小鹏汽车",
+      "brand": "小鹏汽车",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://xiaopeng.jobs.feishu.cn/campus/position/7710193609942075699/detail",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流运营",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "机械类",
+        "车辆工程",
+        "物流管理与工程类",
+        "物流管理",
+        "供应链管理"
+      ],
+      "graduation_requirement": "【27届校招】海外物流管理培训生（俄罗斯）\n2027届应届毕业生，本科及以上学历。",
+      "major_requirement": "物流、供应链、国际贸易、关务、机械、车辆工程等相关专业，能够接受长期在俄罗斯基地工作。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语口语和书面表达",
+        "物流或供应链管理基础",
+        "工厂发运",
+        "海运跟踪",
+        "堆场交接",
+        "库存管理",
+        "Excel"
+      ],
+      "posted_at": "2026-11-20T11:04:52.274000",
+      "first_seen_at": "2026-11-20T20:54:54.896871",
+      "last_seen_at": "2026-12-17T19:33:03.878457"
+    },
+    {
+      "id": 1160440,
+      "title": "大宗商品部检验岗",
+      "company": "中理检验有限公司",
+      "brand": "中理检验",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=227922649974574234",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "交通运输",
+        "物流管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业不限，交通运输、航运管理、物流管理类相关专业优先",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通能力",
+        "驾照",
+        "独立开车"
+      ],
+      "posted_at": "2026-11-20T00:00:00",
+      "first_seen_at": "2026-11-20T20:51:02.795532",
+      "last_seen_at": "2026-12-17T19:05:37.239927"
+    },
+    {
+      "id": 1158363,
+      "title": "青年干部（储备管理人才）（泉州）-仓储(J10482)",
+      "company": "丽迅物流",
+      "brand": "丽迅物流",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4xXrvi1woQQf3gFbCS2GS62Y.ico",
+      "company_tags": [],
+      "url": "https://lesoon.zhiye.com/campus/detail?jobAdId=bff1fec0-c8b5-4396-a77a-b88ba210cdaf",
+      "status": "open",
+      "cities": [
+        "泉州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "泉州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "交通运输",
+        "物流管理",
+        "物流工程",
+        "供应链管理"
+      ],
+      "graduation_requirement": "2027届全日制统招本科及以上毕业生；",
+      "major_requirement": "专业：物流管理、供应链管理、物流工程、交通运输专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-19T11:33:46",
+      "first_seen_at": "2026-11-19T23:32:37.777619",
+      "last_seen_at": "2026-12-17T21:44:33.370696"
+    },
+    {
+      "id": 1158364,
+      "title": "青年干部（储备管理人才）-南区-（广东泉州）-仓储(J10489)",
+      "company": "丽迅物流",
+      "brand": "丽迅物流",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4xXrvi1woQQf3gFbCS2GS62Y.ico",
+      "company_tags": [],
+      "url": "https://lesoon.zhiye.com/campus/detail?jobAdId=b7cf1ed0-52dc-4902-9380-31c87b13a25a",
+      "status": "open",
+      "cities": [
+        "泉州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "福建",
+          "city": "泉州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": "仓库主管/经理",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "交通运输",
+        "物流管理与工程类",
+        "物流管理",
+        "供应链管理"
+      ],
+      "graduation_requirement": "2027届全日制统招本科或专升本毕业生，物流、供应链、交通运输等相关专业优先。",
+      "major_requirement": "物流、供应链、交通运输等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-11-19T11:29:12",
+      "first_seen_at": "2026-11-19T23:32:37.777619",
+      "last_seen_at": "2026-12-17T21:44:33.370696"
+    },
+    {
+      "id": 1157993,
+      "title": "外运物流-西北区域-新疆公司-操作岗（2027届秋招）(J32983)",
+      "company": "中外运物流新疆有限公司",
+      "brand": "中外运物流新疆",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://sinotrans.zhiye.com/campus/detail?jobAdId=e02e3536-f0ce-4ff7-8282-c83dd559daf4",
+      "status": "open",
+      "cities": [],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "新疆",
+          "city": ""
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "调度员",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "外运物流-西北区域-新疆公司-操作岗（2027届秋招）(J32983)",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "有物流调度相关工作经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "车辆调配、在途跟踪流程",
+        "沟通协调能力"
+      ],
+      "posted_at": "2026-11-19T10:23:16",
+      "first_seen_at": "2026-11-19T22:37:53.111493",
+      "last_seen_at": "2026-12-17T22:02:41.432832"
+    },
+    {
+      "id": 1156873,
+      "title": "业务部理货岗",
+      "company": "中联理货有限公司",
+      "brand": "中联理货",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=227789962915876005",
+      "status": "open",
+      "cities": [
+        "日照"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "日照"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流专员",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 9000,
+      "skills": [
+        "智能理货系统",
+        "木材检尺"
+      ],
+      "posted_at": "2026-11-19T00:00:00",
+      "first_seen_at": "2026-11-19T20:56:25.869308",
+      "last_seen_at": "2026-12-17T19:05:37.239927"
+    },
+    {
+      "id": 1156811,
+      "title": "国际物流岗",
+      "company": "中材建设有限公司",
+      "brand": "中材建设",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=227779845063445659",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "物流专员",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "物流管理"
+      ],
+      "graduation_requirement": "本科及以上学历，在校或应届毕业生；",
+      "major_requirement": "所学专业为国际贸易、物流管理等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 20000,
+      "skills": [
+        "英语四级及以上",
+        "国际贸易实务、国际物流、报关报检等专业基础知识"
+      ],
+      "posted_at": "2026-11-19T00:00:00",
+      "first_seen_at": "2026-11-19T20:48:39.063404",
+      "last_seen_at": "2026-12-17T19:05:48.169724"
+    }
+  ]
+}
