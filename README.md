@@ -1,8 +1,8 @@
 # 2027 供应链物流校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的供应链物流方向的校招岗位（含物流、仓储与交通运输岗位），共 103 个，每天自动更新。
+最近 30 天企业官网新发布的供应链物流方向的校招岗位（含物流、仓储与交通运输岗位），共 98 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_supply-chain_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,9 +50,9 @@
 
 ## 目录
 
-- [物流](#物流)（80）
+- [物流](#物流)（76）
 - [仓储](#仓储)（16）
-- [交通/运输](#交通运输)（7）
+- [交通/运输](#交通运输)（6）
 
 ## 物流
 
@@ -134,10 +134,6 @@
 | 骏安供应链科技 | 骏安供应链科技有限公司押运干部岗 | 北京 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1165789.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81) |
 | 江西九州通药业 | 物流管理培生 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162629.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81) |
 | 绿源集团控股 | 供应链工程师(J11413) | 金华 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163078.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81) |
-| 上海光通信 | 【2027校招】物流仓储工程师 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161266.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81) |
-| 小鹏汽车 | 【27届校招】海外物流管理培训生（俄罗斯） | — | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160493.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81) |
-| 小鹏汽车 | 【27届校招】海外物流管理培训生（俄罗斯） | — | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160474.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81) |
-| 中理检验 | 大宗商品部检验岗 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160440.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81) |
 
 ## 仓储
 
@@ -169,7 +165,6 @@
 | 上海电力 | 燃料公司-海船轮机 | — | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1201972.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E4%BA%A4%E9%80%9A%2F%E8%BF%90%E8%BE%93) |
 | 上海电力 | 燃料公司-海船驾驶 | — | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1201975.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E4%BA%A4%E9%80%9A%2F%E8%BF%90%E8%BE%93) |
 | 上海电力 | 燃料公司-海船驾驶 | — | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1201952.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E4%BA%A4%E9%80%9A%2F%E8%BF%90%E8%BE%93) |
-| 黄山中铁轨道旅游开发 | 行车组织工程师 | 黄山 | 2026-12-05 | — | [投递](https://jinliqiuzhi.com/jobs/1195921.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E4%BA%A4%E9%80%9A%2F%E8%BF%90%E8%BE%93) |
 | 中石化中海船舶燃料供应 | 保税事业部船员【驾驶方向】 | 广州 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1165297.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E4%BA%A4%E9%80%9A%2F%E8%BF%90%E8%BE%93) |
 
 ## 说明
