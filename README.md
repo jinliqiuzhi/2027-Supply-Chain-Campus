@@ -1,8 +1,8 @@
 # 2027 供应链物流校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的供应链物流方向的校招岗位（含物流、仓储与交通运输岗位），兼顾 2026 届春招补录与 2027 届校招，共 **109** 个，每天自动更新。
+最近 30 天企业官网新发布的供应链物流方向的校招岗位（含物流、仓储与交通运输岗位），兼顾 2026 届春招补录与 2027 届校招，共 **107** 个，每天自动更新。
 
-最近更新：**2026-12-29**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-30**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>109</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/logistics.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_supply-chain_campus">锦鲤求职 · 供应链物流校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>107</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/logistics.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_supply-chain_campus">锦鲤求职 · 供应链物流校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/logistics.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_supply-chain_campus">
@@ -30,7 +30,7 @@
 
 ## 目录
 
-- [物流](#物流)（85）
+- [物流](#物流)（83）
 - [仓储](#仓储)（18）
 - [交通/运输](#交通运输)（6）
 
@@ -38,6 +38,9 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **晟通集团** | **[物流管培生](https://jinliqiuzhi.com/jobs/1230228.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | — | 2026-12-29 | — |
+| ↳ | **[物流管培生](https://jinliqiuzhi.com/jobs/1230233.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | — | 2026-12-29 | — |
+| **杭州天扬机械** | **[单证物流师](https://jinliqiuzhi.com/jobs/1230382.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 杭州 | 2026-12-29 | — |
 | **中国外运** | **[外运物流-华南区域-深圳公司-单证高级专员(J34672)](https://jinliqiuzhi.com/jobs/1226745.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 深圳 | 2026-12-25 | — |
 | ↳ | **[外运物流-华南区域-深圳公司-单证高级专员(J34671)](https://jinliqiuzhi.com/jobs/1226746.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 深圳 | 2026-12-25 | — |
 | ↳ | **[外运物流-华南区域-深圳公司-运输调度高级专员(J34670)](https://jinliqiuzhi.com/jobs/1226747.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 深圳、惠州 | 2026-12-25 | — |
@@ -118,11 +121,6 @@
 | ↳ | **[交付供应管理专员](https://jinliqiuzhi.com/jobs/1191015.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | — | 2026-12-01 | — |
 | ↳ | **[物流交付专员（风电）](https://jinliqiuzhi.com/jobs/1191069.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 北京 | 2026-12-01 | — |
 | ↳ | **[物流交付专员（风电）](https://jinliqiuzhi.com/jobs/1191037.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 北京 | 2026-12-01 | — |
-| **阿里巴巴** | **[盒马星管培生（物流方向）](https://jinliqiuzhi.com/jobs/1187168.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 上海 | 2026-12-01 | — |
-| **中建安装集团有限公司东北公司** | **[供应链管理岗](https://jinliqiuzhi.com/jobs/1182728.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 大连 | 2026-12-01 | — |
-| ↳ | **[供应链管理岗](https://jinliqiuzhi.com/jobs/1182305.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 大连 | 2026-12-01 | — |
-| **阿里巴巴** | **[盒马星管培生（供应链方向）](https://jinliqiuzhi.com/jobs/1187173.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 上海 | 2026-12-01 | — |
-| **河南省视博电子** | **[供应链管培生](https://jinliqiuzhi.com/jobs/1188709.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 郑州 | 2026-12-01 | — |
 
 ## 仓储
 
