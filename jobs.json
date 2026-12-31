@@ -1,7 +1,232 @@
 {
-  "updated": "2026-12-30",
-  "from": "2026-12-01",
+  "updated": "2026-12-31",
+  "from": "2026-12-02",
   "jobs": [
+    {
+      "id": 1231050,
+      "title": "伊利2027届校招-供应专训生（婴幼儿辽宁）",
+      "company": "伊利股份",
+      "brand": "伊利",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3V7JM74tVwx4KrpFo21n9cn.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://yili.hotjob.cn/wt/yili/web/index?brandCode=1&recruitType=1#postId=539510",
+      "status": "open",
+      "cities": [
+        "沈阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "辽宁",
+          "city": "沈阳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "食品/农业"
+      ],
+      "majors": [
+        "物流管理与工程类",
+        "供应链管理"
+      ],
+      "graduation_requirement": "伊利2027届校招-供应专训生（婴幼儿辽宁）\n2027届本科及以上学历毕业生；",
+      "major_requirement": "物流、供应链、财务等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语四级（425分以上)"
+      ],
+      "posted_at": "2026-12-30T09:00:55",
+      "first_seen_at": "2026-12-30T19:01:08.288361",
+      "last_seen_at": "2026-12-30T19:04:14.577179"
+    },
+    {
+      "id": 1231096,
+      "title": "运营操作岗",
+      "company": "烟台中远海运物流供应链有限公司",
+      "brand": "烟台中远海运物流供应链",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233688307370826319",
+      "status": "open",
+      "cities": [
+        "烟台"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "烟台"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "俄语"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "全日制本科及以上学历，俄语专业；二外英语专业优先；中共党员优先。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "口语表达能力",
+        "Office等常用办公软件"
+      ],
+      "posted_at": "2026-12-29T16:00:00",
+      "first_seen_at": "2026-12-30T19:06:05.010855",
+      "last_seen_at": "2026-12-30T19:07:18.998263"
+    },
+    {
+      "id": 1231091,
+      "title": "多式联运部操作",
+      "company": "青岛中远海运物流有限公司",
+      "brand": "青岛中远海运物流",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233422891595598553",
+      "status": "open",
+      "cities": [
+        "西安"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "陕西",
+          "city": "西安"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "水/空/陆运操作",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "境内院校应届毕业生需于2027年8月1日前取得毕业证书、境外院校应届毕业生需于2027年12月31日前取得毕业证书的毕业生;",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "海运及多式联运业务流程",
+        "多方跨主体协调",
+        "外语听说读写能力",
+        "商务文字写作水平",
+        "海运术语",
+        "英文商务函件"
+      ],
+      "posted_at": "2026-12-29T16:00:00",
+      "first_seen_at": "2026-12-30T19:06:05.010855",
+      "last_seen_at": "2026-12-30T19:07:27.117153"
+    },
+    {
+      "id": 1231090,
+      "title": "工程物流部单证操作",
+      "company": "青岛中远海运物流有限公司",
+      "brand": "青岛中远海运物流",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=233727543474129625",
+      "status": "open",
+      "cities": [
+        "西安"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "陕西",
+          "city": "西安"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "水/空/陆运操作",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "俄语"
+      ],
+      "graduation_requirement": "境内院校应届毕业生需于2027年8月1日前取得毕业证书、境外院校应届毕业生需于2027年12月31日前取得毕业证书的毕业生;",
+      "major_requirement": "俄语专业，具备较好的俄语听说读写能力，同时具备良好中文文字写作水平；",
+      "major_status": "required",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "俄语听说读写能力",
+        "中文文字写作水平",
+        "项目物流、招投标、结算业务"
+      ],
+      "posted_at": "2026-12-29T16:00:00",
+      "first_seen_at": "2026-12-30T19:06:05.010855",
+      "last_seen_at": "2026-12-30T19:07:20.095651"
+    },
     {
       "id": 1230228,
       "title": "物流管培生",
@@ -44,7 +269,7 @@
       "skills": [],
       "posted_at": "2026-12-29T09:44:51",
       "first_seen_at": "2026-12-29T20:37:23.066346",
-      "last_seen_at": "2026-12-29T20:39:17.694893"
+      "last_seen_at": "2026-12-30T20:33:48.424426"
     },
     {
       "id": 1230233,
@@ -88,7 +313,7 @@
       "skills": [],
       "posted_at": "2026-12-29T09:42:02",
       "first_seen_at": "2026-12-29T20:37:23.066346",
-      "last_seen_at": "2026-12-29T20:39:13.750817"
+      "last_seen_at": "2026-12-30T20:33:48.424426"
     },
     {
       "id": 1230382,
@@ -138,7 +363,7 @@
       ],
       "posted_at": "2026-12-29T02:51:07",
       "first_seen_at": "2026-12-29T20:45:08.029599",
-      "last_seen_at": "2026-12-29T20:48:05.961972"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1226745,
@@ -194,7 +419,7 @@
       ],
       "posted_at": "2026-12-25T10:01:45",
       "first_seen_at": "2026-12-25T22:14:56.534168",
-      "last_seen_at": "2026-12-29T22:20:45.717486"
+      "last_seen_at": "2026-12-30T22:15:34.513412"
     },
     {
       "id": 1226746,
@@ -250,7 +475,7 @@
       ],
       "posted_at": "2026-12-25T09:56:59.163781",
       "first_seen_at": "2026-12-25T22:14:56.534168",
-      "last_seen_at": "2026-12-29T22:20:45.717486"
+      "last_seen_at": "2026-12-30T22:15:34.513412"
     },
     {
       "id": 1226747,
@@ -312,7 +537,7 @@
       ],
       "posted_at": "2026-12-25T09:12:39",
       "first_seen_at": "2026-12-25T22:14:56.534168",
-      "last_seen_at": "2026-12-29T22:20:45.717486"
+      "last_seen_at": "2026-12-30T22:15:34.513412"
     },
     {
       "id": 1226748,
@@ -370,7 +595,7 @@
       ],
       "posted_at": "2026-12-25T05:49:11",
       "first_seen_at": "2026-12-25T22:14:56.534168",
-      "last_seen_at": "2026-12-29T22:20:45.717486"
+      "last_seen_at": "2026-12-30T22:15:34.513412"
     },
     {
       "id": 1226446,
@@ -421,7 +646,7 @@
       ],
       "posted_at": "2026-12-25T01:34:08",
       "first_seen_at": "2026-12-25T20:56:23.573821",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1226462,
@@ -481,7 +706,7 @@
       ],
       "posted_at": "2026-12-25T01:00:00",
       "first_seen_at": "2026-12-25T20:56:23.573821",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1225732,
@@ -538,7 +763,7 @@
       ],
       "posted_at": "2026-12-24T19:28:24.524000",
       "first_seen_at": "2026-12-25T19:25:51.533133",
-      "last_seen_at": "2026-12-29T20:13:26.466703"
+      "last_seen_at": "2026-12-30T19:27:55.749873"
     },
     {
       "id": 1225721,
@@ -595,7 +820,7 @@
       ],
       "posted_at": "2026-12-24T19:28:24.524000",
       "first_seen_at": "2026-12-25T19:24:53.536999",
-      "last_seen_at": "2026-12-29T20:13:34.302448"
+      "last_seen_at": "2026-12-30T19:27:02.560925"
     },
     {
       "id": 1226470,
@@ -659,7 +884,7 @@
       ],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T21:00:23.958257",
-      "last_seen_at": "2026-12-29T19:21:07.809279"
+      "last_seen_at": "2026-12-30T21:07:12.340646"
     },
     {
       "id": 1225388,
@@ -724,7 +949,7 @@
       ],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T19:06:00.492788",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1225383,
@@ -781,7 +1006,7 @@
       ],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T19:06:00.492788",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1225147,
@@ -839,7 +1064,7 @@
       ],
       "posted_at": "2026-12-24T05:54:56",
       "first_seen_at": "2026-12-24T22:13:03.641252",
-      "last_seen_at": "2026-12-29T22:18:51.820313"
+      "last_seen_at": "2026-12-30T22:12:54.057054"
     },
     {
       "id": 1224819,
@@ -886,7 +1111,7 @@
       "skills": [],
       "posted_at": "2026-12-24T04:37:58",
       "first_seen_at": "2026-12-24T20:56:23.349977",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1224810,
@@ -942,7 +1167,7 @@
       "skills": [],
       "posted_at": "2026-12-23T22:38:02",
       "first_seen_at": "2026-12-24T20:58:21.713136",
-      "last_seen_at": "2026-12-29T20:45:08.753168"
+      "last_seen_at": "2026-12-30T21:06:24.232827"
     },
     {
       "id": 1223655,
@@ -998,7 +1223,7 @@
       ],
       "posted_at": "2026-12-23T16:00:00",
       "first_seen_at": "2026-12-24T19:07:50.138509",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1223650,
@@ -1060,7 +1285,7 @@
       ],
       "posted_at": "2026-12-23T16:00:00",
       "first_seen_at": "2026-12-24T19:07:50.138509",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1223647,
@@ -1115,7 +1340,7 @@
       ],
       "posted_at": "2026-12-23T16:00:00",
       "first_seen_at": "2026-12-24T19:07:50.138509",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1221610,
@@ -1174,7 +1399,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:08:00.993137",
-      "last_seen_at": "2026-12-29T19:07:20.279481"
+      "last_seen_at": "2026-12-30T19:07:15.284045"
     },
     {
       "id": 1221582,
@@ -1229,7 +1454,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:06:46.863102",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1221577,
@@ -1290,7 +1515,7 @@
       ],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:06:46.863102",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1221571,
@@ -1342,7 +1567,7 @@
       "skills": [],
       "posted_at": "2026-12-22T16:00:00",
       "first_seen_at": "2026-12-23T19:06:46.863102",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1219696,
@@ -1400,7 +1625,7 @@
       ],
       "posted_at": "2026-12-22T07:29:29",
       "first_seen_at": "2026-12-22T19:07:40.041383",
-      "last_seen_at": "2026-12-29T19:09:41.819609"
+      "last_seen_at": "2026-12-30T19:05:46.804723"
     },
     {
       "id": 1219566,
@@ -1458,7 +1683,7 @@
       ],
       "posted_at": "2026-12-22T02:03:00",
       "first_seen_at": "2026-12-22T19:01:09.453067",
-      "last_seen_at": "2026-12-29T19:01:06.089128"
+      "last_seen_at": "2026-12-30T19:01:08.288361"
     },
     {
       "id": 1220594,
@@ -1514,7 +1739,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T20:19:18.657750",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1220032,
@@ -1572,7 +1797,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T19:22:38.883153",
-      "last_seen_at": "2026-12-29T19:24:40.808339"
+      "last_seen_at": "2026-12-30T19:24:36.592207"
     },
     {
       "id": 1219965,
@@ -1630,7 +1855,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T19:19:51.901227",
-      "last_seen_at": "2026-12-29T19:19:48.086202"
+      "last_seen_at": "2026-12-30T19:21:42.267968"
     },
     {
       "id": 1219648,
@@ -1684,7 +1909,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T19:05:27.716726",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1219108,
@@ -1744,7 +1969,7 @@
       ],
       "posted_at": "2026-12-21T03:54:53",
       "first_seen_at": "2026-12-21T21:10:23.416569",
-      "last_seen_at": "2026-12-29T21:12:39.868729"
+      "last_seen_at": "2026-12-30T21:00:23.616970"
     },
     {
       "id": 1217337,
@@ -1801,7 +2026,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:56.378098",
-      "last_seen_at": "2026-12-29T19:07:20.279481"
+      "last_seen_at": "2026-12-30T19:07:15.284045"
     },
     {
       "id": 1217272,
@@ -1858,62 +2083,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
-    },
-    {
-      "id": 1217297,
-      "title": "操作业务岗",
-      "company": "广州南沙海港集装箱码头有限公司",
-      "brand": "广州南沙海港集装箱码头",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ecRuh2Hr29f1FcTrf38lOkA.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=232132441374984327",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "供应链/物流",
-      "subcategory": "物流",
-      "category_l3": "水/空/陆运操作",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "交通/物流"
-      ],
-      "majors": [
-        "交通运输",
-        "物流管理"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "大学本科及以上，港口及航运业务、交通运输、物流管理等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 10000,
-      "salary_max": 13000,
-      "skills": [
-        "英语听读写",
-        "沟通和语言表达能力"
-      ],
-      "posted_at": "2026-12-18T16:00:00",
-      "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1215100,
@@ -1966,7 +2136,7 @@
       ],
       "posted_at": "2026-12-18T05:49:26",
       "first_seen_at": "2026-12-18T19:05:58.256159",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1218892,
@@ -2019,7 +2189,7 @@
       ],
       "posted_at": "2026-12-18T01:36:57",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1215141,
@@ -2087,7 +2257,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:06:40.458132",
-      "last_seen_at": "2026-12-29T19:07:20.279481"
+      "last_seen_at": "2026-12-30T19:07:15.284045"
     },
     {
       "id": 1215117,
@@ -2155,7 +2325,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:05:58.256159",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1214073,
@@ -2207,7 +2377,7 @@
       ],
       "posted_at": "2026-12-17T08:58:31",
       "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1214893,
@@ -2262,7 +2432,7 @@
       ],
       "posted_at": "2026-12-17T06:25:03",
       "first_seen_at": "2026-12-17T21:42:27.004699",
-      "last_seen_at": "2026-12-29T21:54:29.823502"
+      "last_seen_at": "2026-12-30T21:42:22.635051"
     },
     {
       "id": 1213159,
@@ -2315,72 +2485,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:05:37.239927",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
-    },
-    {
-      "id": 1213154,
-      "title": "智能调度岗",
-      "company": "上海泛亚航运有限公司",
-      "brand": "上海泛亚航运",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3hKIhR3vPJ3R3H2FKK3lbM5F.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231799704940189546",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "供应链/物流",
-      "subcategory": "物流",
-      "category_l3": "调度员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "交通/物流"
-      ],
-      "majors": [
-        "交通运输",
-        "物流管理"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "本科及以上学历，交通运输、物流管理、航线运营、国际航运等相关专业者优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "基础数据分析与数据处理能力",
-        "办公工具",
-        "表格整理",
-        "数据比对",
-        "航线规划",
-        "班次优化",
-        "资源统筹",
-        "路径调度",
-        "航运业务全流程",
-        "船舶调度、配载、航线规划等业务场景",
-        "航线排布复盘",
-        "运力优化分析"
-      ],
-      "posted_at": "2026-12-16T16:00:00",
-      "first_seen_at": "2026-12-17T19:05:37.239927",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1211161,
@@ -2451,7 +2556,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:05:36.553475",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1211160,
@@ -2522,7 +2627,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:05:36.553475",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1211159,
@@ -2578,7 +2683,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T19:05:36.553475",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1210697,
@@ -2636,7 +2741,7 @@
       ],
       "posted_at": "2026-12-15T09:38:10",
       "first_seen_at": "2026-12-15T21:20:25.723091",
-      "last_seen_at": "2026-12-29T21:28:30.992908"
+      "last_seen_at": "2026-12-30T21:24:32.392386"
     },
     {
       "id": 1210557,
@@ -2692,7 +2797,7 @@
       ],
       "posted_at": "2026-12-15T09:31:27",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1208624,
@@ -2754,7 +2859,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:07:57.292978",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1208622,
@@ -2816,7 +2921,7 @@
       ],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:07:57.292978",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1208344,
@@ -2875,7 +2980,7 @@
       ],
       "posted_at": "2026-12-14T06:46:02",
       "first_seen_at": "2026-12-14T22:20:37.441565",
-      "last_seen_at": "2026-12-29T22:28:44.825857"
+      "last_seen_at": "2026-12-30T22:22:39.916709"
     },
     {
       "id": 1206228,
@@ -2935,7 +3040,7 @@
       ],
       "posted_at": "2026-12-14T04:45:56",
       "first_seen_at": "2026-12-14T19:00:59.809065",
-      "last_seen_at": "2026-12-29T19:01:06.089128"
+      "last_seen_at": "2026-12-30T19:01:08.288361"
     },
     {
       "id": 1206480,
@@ -2990,7 +3095,7 @@
       ],
       "posted_at": "2026-12-14T00:00:00",
       "first_seen_at": "2026-12-14T19:08:43.046509",
-      "last_seen_at": "2026-12-29T19:06:44.890893"
+      "last_seen_at": "2026-12-30T19:06:52.113805"
     },
     {
       "id": 1207928,
@@ -3045,7 +3150,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:16:20.923644",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1205338,
@@ -3102,7 +3207,7 @@
       ],
       "posted_at": "2026-12-11T02:09:38",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1205394,
@@ -3157,7 +3262,7 @@
       ],
       "posted_at": "2026-12-11T01:18:56",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1204023,
@@ -3274,7 +3379,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1205323,
@@ -3325,7 +3430,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1205320,
@@ -3378,7 +3483,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T21:04:08.425316",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1204428,
@@ -3433,7 +3538,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:43:50.946488",
-      "last_seen_at": "2026-12-29T19:30:51.854272"
+      "last_seen_at": "2026-12-30T20:58:39.045815"
     },
     {
       "id": 1203926,
@@ -3521,7 +3626,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:05:08.189091",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1203339,
@@ -3579,7 +3684,7 @@
       ],
       "posted_at": "2026-12-10T07:51:49",
       "first_seen_at": "2026-12-11T06:12:59.635930",
-      "last_seen_at": "2026-12-29T22:38:29.170893"
+      "last_seen_at": "2026-12-30T22:32:33.414621"
     },
     {
       "id": 1203642,
@@ -3636,7 +3741,7 @@
       ],
       "posted_at": "2026-12-10T07:10:03",
       "first_seen_at": "2026-12-11T14:24:56.293050",
-      "last_seen_at": "2026-12-29T20:13:01.611938"
+      "last_seen_at": "2026-12-30T20:02:23.797143"
     },
     {
       "id": 1203425,
@@ -3721,7 +3826,7 @@
       ],
       "posted_at": "2026-12-10T05:09:19",
       "first_seen_at": "2026-12-11T07:19:01.596984",
-      "last_seen_at": "2026-12-29T22:18:22.783290"
+      "last_seen_at": "2026-12-30T22:10:22.872215"
     },
     {
       "id": 1203813,
@@ -3789,7 +3894,7 @@
       ],
       "posted_at": "2026-12-10T03:40:53",
       "first_seen_at": "2026-12-11T18:03:57.170508",
-      "last_seen_at": "2026-12-29T21:09:02.047046"
+      "last_seen_at": "2026-12-30T20:56:42.767519"
     },
     {
       "id": 1203641,
@@ -3846,7 +3951,7 @@
       ],
       "posted_at": "2026-12-10T03:33:06",
       "first_seen_at": "2026-12-11T14:24:56.293050",
-      "last_seen_at": "2026-12-29T20:13:01.611938"
+      "last_seen_at": "2026-12-30T20:02:23.797143"
     },
     {
       "id": 1201972,
@@ -3893,7 +3998,7 @@
       "skills": [],
       "posted_at": "2026-12-10T02:11:01",
       "first_seen_at": "2026-12-10T19:30:51.840929",
-      "last_seen_at": "2026-12-29T19:28:59.137018"
+      "last_seen_at": "2026-12-30T19:26:59.996615"
     },
     {
       "id": 1201975,
@@ -3940,7 +4045,7 @@
       "skills": [],
       "posted_at": "2026-12-10T01:56:19",
       "first_seen_at": "2026-12-10T19:30:51.840929",
-      "last_seen_at": "2026-12-29T19:28:59.137018"
+      "last_seen_at": "2026-12-30T19:26:59.996615"
     },
     {
       "id": 1201952,
@@ -3987,7 +4092,7 @@
       "skills": [],
       "posted_at": "2026-12-10T01:56:19",
       "first_seen_at": "2026-12-10T19:29:18.823184",
-      "last_seen_at": "2026-12-29T19:23:44.599889"
+      "last_seen_at": "2026-12-30T19:23:43.446517"
     },
     {
       "id": 1200898,
@@ -4043,7 +4148,7 @@
       ],
       "posted_at": "2026-12-09T04:37:56",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1200909,
@@ -4105,7 +4210,7 @@
       ],
       "posted_at": "2026-12-09T04:28:06",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1200890,
@@ -4174,7 +4279,7 @@
       ],
       "posted_at": "2026-12-09T04:14:15",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1200867,
@@ -4232,7 +4337,7 @@
       ],
       "posted_at": "2026-12-09T04:03:41",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1200864,
@@ -4285,7 +4390,7 @@
       ],
       "posted_at": "2026-12-09T01:04:06",
       "first_seen_at": "2026-12-09T21:07:16.011474",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1199072,
@@ -4341,7 +4446,7 @@
       ],
       "posted_at": "2026-12-08T17:35:01.084000",
       "first_seen_at": "2026-12-09T19:20:12.189640",
-      "last_seen_at": "2026-12-29T19:17:35.261125"
+      "last_seen_at": "2026-12-30T19:17:31.938956"
     },
     {
       "id": 1196500,
@@ -4393,7 +4498,7 @@
       ],
       "posted_at": "2026-12-08T05:52:24",
       "first_seen_at": "2026-12-08T19:08:19.501288",
-      "last_seen_at": "2026-12-29T19:07:09.860435"
+      "last_seen_at": "2026-12-30T19:07:12.316011"
     },
     {
       "id": 1196501,
@@ -4446,7 +4551,7 @@
       ],
       "posted_at": "2026-12-08T05:52:04",
       "first_seen_at": "2026-12-08T19:08:19.501288",
-      "last_seen_at": "2026-12-29T19:07:09.860435"
+      "last_seen_at": "2026-12-30T19:07:12.316011"
     },
     {
       "id": 1196509,
@@ -4499,7 +4604,7 @@
       ],
       "posted_at": "2026-12-08T05:46:49",
       "first_seen_at": "2026-12-08T19:08:19.501288",
-      "last_seen_at": "2026-12-29T19:07:09.860435"
+      "last_seen_at": "2026-12-30T19:07:12.316011"
     },
     {
       "id": 1196906,
@@ -4556,7 +4661,7 @@
       ],
       "posted_at": "2026-12-08T03:25:02",
       "first_seen_at": "2026-12-08T19:26:59.373945",
-      "last_seen_at": "2026-12-29T21:09:02.047046"
+      "last_seen_at": "2026-12-30T20:56:42.767519"
     },
     {
       "id": 1198403,
@@ -4608,7 +4713,7 @@
       ],
       "posted_at": "2026-12-08T01:02:39",
       "first_seen_at": "2026-12-08T20:49:57.257777",
-      "last_seen_at": "2026-12-29T20:47:29.338233"
+      "last_seen_at": "2026-12-30T20:43:29.509241"
     },
     {
       "id": 1197376,
@@ -4670,7 +4775,7 @@
       ],
       "posted_at": "2026-12-08T00:13:14.825000",
       "first_seen_at": "2026-12-08T19:49:53.208321",
-      "last_seen_at": "2026-12-29T19:39:05.011964"
+      "last_seen_at": "2026-12-30T19:38:58.581162"
     },
     {
       "id": 1194909,
@@ -4721,7 +4826,7 @@
       ],
       "posted_at": "2026-12-07T07:42:11",
       "first_seen_at": "2026-12-07T19:38:06.430427",
-      "last_seen_at": "2026-12-29T20:47:29.338233"
+      "last_seen_at": "2026-12-30T20:43:29.509241"
     },
     {
       "id": 1194886,
@@ -4770,7 +4875,7 @@
       "skills": [],
       "posted_at": "2026-12-07T07:00:40",
       "first_seen_at": "2026-12-07T19:36:12.178166",
-      "last_seen_at": "2026-12-29T21:09:10.201039"
+      "last_seen_at": "2026-12-30T21:06:58.875173"
     },
     {
       "id": 1194416,
@@ -4819,7 +4924,7 @@
       "skills": [],
       "posted_at": "2026-12-07T07:00:40",
       "first_seen_at": "2026-12-07T19:12:00.568957",
-      "last_seen_at": "2026-12-29T21:10:55.815793"
+      "last_seen_at": "2026-12-30T21:07:38.619935"
     },
     {
       "id": 1195902,
@@ -4869,7 +4974,7 @@
       ],
       "posted_at": "2026-12-07T04:37:11",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1195659,
@@ -4931,7 +5036,7 @@
       ],
       "posted_at": "2026-12-07T01:20:42",
       "first_seen_at": "2026-12-07T20:45:56.855761",
-      "last_seen_at": "2026-12-29T19:35:13.549959"
+      "last_seen_at": "2026-12-30T19:29:46.837530"
     },
     {
       "id": 1195819,
@@ -4988,7 +5093,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T20:58:51.873400",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1194846,
@@ -5041,7 +5146,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:32:33.940180",
-      "last_seen_at": "2026-12-29T19:31:24.849467"
+      "last_seen_at": "2026-12-30T19:27:30.903414"
     },
     {
       "id": 1194757,
@@ -5090,7 +5195,7 @@
       "skills": [],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T19:29:32.796564",
-      "last_seen_at": "2026-12-29T19:24:15.804425"
+      "last_seen_at": "2026-12-30T19:24:13.193980"
     },
     {
       "id": 1191743,
@@ -5143,7 +5248,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:05:21.239170",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
+      "last_seen_at": "2026-12-30T19:06:05.010855"
     },
     {
       "id": 1186817,
@@ -5198,7 +5303,7 @@
       ],
       "posted_at": "2026-12-03T01:02:56",
       "first_seen_at": "2026-12-03T17:08:53.613567",
-      "last_seen_at": "2026-12-29T20:19:39.120597"
+      "last_seen_at": "2026-12-30T20:07:04.784595"
     },
     {
       "id": 1188927,
@@ -5248,7 +5353,7 @@
       ],
       "posted_at": "2026-12-02T11:19:01",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1188925,
@@ -5297,7 +5402,7 @@
       ],
       "posted_at": "2026-12-02T11:12:09",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1188908,
@@ -5346,7 +5451,7 @@
       ],
       "posted_at": "2026-12-02T10:41:45",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1188909,
@@ -5395,7 +5500,7 @@
       ],
       "posted_at": "2026-12-02T09:58:34",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1188598,
@@ -5442,7 +5547,7 @@
       ],
       "posted_at": "2026-12-02T08:30:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1191211,
@@ -5505,7 +5610,7 @@
       ],
       "posted_at": "2026-12-02T07:08:58",
       "first_seen_at": "2026-12-03T19:26:49.567085",
-      "last_seen_at": "2026-12-29T22:20:45.717486"
+      "last_seen_at": "2026-12-30T22:15:34.513412"
     },
     {
       "id": 1188907,
@@ -5552,7 +5657,7 @@
       ],
       "posted_at": "2026-12-02T06:59:03",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1188607,
@@ -5603,7 +5708,7 @@
       "skills": [],
       "posted_at": "2026-12-02T00:00:59",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1187055,
@@ -5665,416 +5770,6 @@
       "posted_at": "2026-12-02T00:00:00",
       "first_seen_at": "2026-12-03T17:19:36.308611",
       "last_seen_at": "2026-12-12T20:05:38.932687"
-    },
-    {
-      "id": 1184302,
-      "title": "仓储管理岗",
-      "company": "深圳中远海运智慧供应链有限公司",
-      "brand": "深圳中远海运智慧供应链",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3G1OiU3NqvCj2BUslf1gEXsm.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229663043468918812",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "供应链/物流",
-      "subcategory": "仓储",
-      "category_l3": "仓库主管/经理",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "交通/物流"
-      ],
-      "majors": [
-        "计算机类",
-        "物流管理"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "物流管理、法务、计算机等相关专业优先。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "谈判能力",
-        "风险管控意识",
-        "使用电脑",
-        "Excel、Word 等办公软件",
-        "文件整理和档案管理意识"
-      ],
-      "posted_at": "2026-12-01T16:00:00",
-      "first_seen_at": "2026-12-03T16:08:04.250065",
-      "last_seen_at": "2026-12-29T19:06:06.978683"
-    },
-    {
-      "id": 1191051,
-      "title": "交付供应管理专员",
-      "company": "三一集团有限公司",
-      "brand": "三一集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Lm0O345sIpt2cXGq44iK2a.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://sanycampus.zhiye.com/campus/detail?jobAdId=1a8db536-f8fb-4931-9af4-a5a7f4a0e652",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "供应链/物流",
-      "subcategory": "物流",
-      "category_l3": "供应链专员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "管理科学与工程类",
-        "物流管理",
-        "物流工程",
-        "供应链管理"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "学历与专业：本科及以上学历，物流管理、物流工程、供应链管理、管理类及工科相关专业优先。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "供应链、产销协同、订单履约或物流运输基础知识",
-        "Office",
-        "Excel",
-        "数据整理和分析能力",
-        "需求预测与库存管理",
-        "ERP订单业务逻辑",
-        "车辆调度与运输计划管理",
-        "大学英语四级或六级考试",
-        "英语听说读写能力"
-      ],
-      "posted_at": "2026-12-01T07:30:30",
-      "first_seen_at": "2026-12-03T19:14:58.816270",
-      "last_seen_at": "2026-12-29T22:12:33.581077"
-    },
-    {
-      "id": 1191015,
-      "title": "交付供应管理专员",
-      "company": "三一集团有限公司",
-      "brand": "三一集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1mHjfE4qMKlC32QilT4pjJdC.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://sany.zhiye.com/campus/detail?jobAdId=1a8db536-f8fb-4931-9af4-a5a7f4a0e652",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "供应链/物流",
-      "subcategory": "物流",
-      "category_l3": "供应链专员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "管理科学与工程类",
-        "物流管理",
-        "物流工程",
-        "供应链管理"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，物流管理、物流工程、供应链管理、管理类及工科相关专业优先。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "供应链、产销协同、订单履约或物流运输基础知识",
-        "Office",
-        "Excel",
-        "数据整理和分析能力",
-        "需求预测与库存管理",
-        "ERP订单业务逻辑",
-        "车辆调度与运输计划管理",
-        "大学英语四级或六级",
-        "日常英语听说读写能力"
-      ],
-      "posted_at": "2026-12-01T07:30:30",
-      "first_seen_at": "2026-12-03T19:13:01.434969",
-      "last_seen_at": "2026-12-29T22:04:36.110719"
-    },
-    {
-      "id": 1188521,
-      "title": "储运操作员",
-      "company": "恒力石化（大连）有限公司",
-      "brand": "恒力石化",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=229505829227728888",
-      "status": "open",
-      "cities": [
-        "大连"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "辽宁",
-          "city": "大连"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "供应链/物流",
-      "subcategory": "仓储",
-      "category_l3": "仓库管理员",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "石油工程",
-        "油气储运工程"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "大专及以上学历，油气储运、石油工程等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 6000,
-      "salary_max": 6500,
-      "skills": [],
-      "posted_at": "2026-12-01T06:55:23",
-      "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
-    },
-    {
-      "id": 1189388,
-      "title": "体系仓储专员(J17094)",
-      "company": "翰森制药",
-      "brand": "翰森制药",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/uaS0k4kkvoRAOAiL31avmk.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://hspharm.zhiye.com/campus/detail?jobAdId=94dd599a-6a9d-4c37-9e0b-ea1fad37fd5f",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "供应链/物流",
-      "subcategory": "仓储",
-      "category_l3": "仓库管理员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "制药工程",
-        "物流管理",
-        "供应链管理"
-      ],
-      "graduation_requirement": "本科及以上学历，物流管理、供应链、制药工程等相关专业优先，应届毕业生",
-      "major_requirement": "本科及以上学历，物流管理、供应链、制药工程等相关专业优先，应届毕业生",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Excel",
-        "PPT",
-        "办公软件",
-        "数据整理与报表处理能力",
-        "仓储出入库",
-        "库存管理基本逻辑",
-        "英语听说读写能力"
-      ],
-      "posted_at": "2026-12-01T05:51:37",
-      "first_seen_at": "2026-12-03T18:13:19.735495",
-      "last_seen_at": "2026-12-29T21:24:25.319416"
-    },
-    {
-      "id": 1191069,
-      "title": "物流交付专员（风电）",
-      "company": "三一集团有限公司",
-      "brand": "三一集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Lm0O345sIpt2cXGq44iK2a.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://sanycampus.zhiye.com/campus/detail?jobAdId=4b88aaa6-13bb-4f38-a80b-65283d24c666",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "供应链/物流",
-      "subcategory": "物流",
-      "category_l3": "物流专员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "英语",
-        "交通运输",
-        "物流管理与工程类",
-        "物流管理",
-        "供应链管理",
-        "工业工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "供应链管理、物流、交通运输、工业工程、国际贸易、工程机械、项目管理、外语（英语/小语种）等相关专业优先。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "计划、仓储、运输及订单交付流程",
-        "Excel",
-        "数据分析",
-        "异常协调",
-        "ERP系统操作",
-        "英语六级"
-      ],
-      "posted_at": "2026-12-01T02:06:54",
-      "first_seen_at": "2026-12-03T19:14:58.816270",
-      "last_seen_at": "2026-12-29T22:12:33.581077"
-    },
-    {
-      "id": 1191037,
-      "title": "物流交付专员（风电）",
-      "company": "三一集团有限公司",
-      "brand": "三一集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1mHjfE4qMKlC32QilT4pjJdC.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://sany.zhiye.com/campus/detail?jobAdId=4b88aaa6-13bb-4f38-a80b-65283d24c666",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "供应链/物流",
-      "subcategory": "物流",
-      "category_l3": "物流专员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "英语",
-        "交通运输",
-        "物流管理与工程类",
-        "物流管理",
-        "供应链管理",
-        "工业工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上；供应链管理、物流、交通运输、工业工程、国际贸易、工程机械、项目管理、外语（英语/小语种）等相关专业优先。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "计划、仓储、运输及订单交付流程",
-        "Excel",
-        "数据分析",
-        "异常协调",
-        "ERP系统操作能力",
-        "英语六级或同等水平"
-      ],
-      "posted_at": "2026-12-01T02:06:54",
-      "first_seen_at": "2026-12-03T19:13:01.434969",
-      "last_seen_at": "2026-12-29T22:04:36.110719"
     }
   ]
 }

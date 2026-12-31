@@ -1,8 +1,8 @@
 # 2027 供应链物流校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的供应链物流方向的校招岗位（含物流、仓储与交通运输岗位），兼顾 2026 届春招补录与 2027 届校招，共 **107** 个，每天自动更新。
+最近 30 天企业官网新发布的供应链物流方向的校招岗位（含物流、仓储与交通运输岗位），兼顾 2026 届春招补录与 2027 届校招，共 **102** 个，每天自动更新。
 
-最近更新：**2026-12-30**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-31**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>107</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/logistics.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_supply-chain_campus">锦鲤求职 · 供应链物流校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>102</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/logistics.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_supply-chain_campus">锦鲤求职 · 供应链物流校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/logistics.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_supply-chain_campus">
@@ -30,14 +30,18 @@
 
 ## 目录
 
-- [物流](#物流)（83）
-- [仓储](#仓储)（18）
+- [物流](#物流)（81）
+- [仓储](#仓储)（15）
 - [交通/运输](#交通运输)（6）
 
 ## 物流
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **伊利** | **[伊利2027届校招-供应专训生（婴幼儿辽宁）](https://jinliqiuzhi.com/jobs/1231050.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 沈阳 | 2026-12-30 | — |
+| **烟台中远海运物流供应链** | **[运营操作岗](https://jinliqiuzhi.com/jobs/1231096.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 烟台 | 2026-12-30 | — |
+| **青岛中远海运物流** | **[多式联运部操作](https://jinliqiuzhi.com/jobs/1231091.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 西安 | 2026-12-30 | — |
+| ↳ | **[工程物流部单证操作](https://jinliqiuzhi.com/jobs/1231090.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 西安 | 2026-12-30 | — |
 | **晟通集团** | **[物流管培生](https://jinliqiuzhi.com/jobs/1230228.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | — | 2026-12-29 | — |
 | ↳ | **[物流管培生](https://jinliqiuzhi.com/jobs/1230233.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | — | 2026-12-29 | — |
 | **杭州天扬机械** | **[单证物流师](https://jinliqiuzhi.com/jobs/1230382.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 杭州 | 2026-12-29 | — |
@@ -67,14 +71,12 @@
 | **广东博力威科技** | **[物流专员（2027）](https://jinliqiuzhi.com/jobs/1219108.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 东莞 | 2026-12-21 | — |
 | **连云港新东方国际货柜码头** | **[调度室调度操作岗](https://jinliqiuzhi.com/jobs/1217337.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 连云港 | 2026-12-21 | — |
 | ↳ | **[调度室调度操作岗](https://jinliqiuzhi.com/jobs/1217272.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 连云港 | 2026-12-21 | — |
-| **广州南沙海港集装箱码头** | **[操作业务岗](https://jinliqiuzhi.com/jobs/1217297.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 广州 | 2026-12-19 | — |
 | **上海中远海运航空货运代理** | **[ADKJDL4-出口部操作专员](https://jinliqiuzhi.com/jobs/1215100.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 上海 | 2026-12-18 | — |
 | **正大农业** | **[粮食供应链管理储备](https://jinliqiuzhi.com/jobs/1218892.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | — | 2026-12-18 | — |
 | **天津港集装箱码头** | **[交通运输管理见习员](https://jinliqiuzhi.com/jobs/1215141.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 天津 | 2026-12-18 | — |
 | ↳ | **[交通运输管理见习员](https://jinliqiuzhi.com/jobs/1215117.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 天津 | 2026-12-18 | — |
 | **中外运集装箱运输** | **[口岸操作(J10342)](https://jinliqiuzhi.com/jobs/1214073.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 南京 | 2026-12-17 | — |
 | **上海中远海运集装箱运输信息服务** | **[数据审核操作岗](https://jinliqiuzhi.com/jobs/1213159.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 上海 | 2026-12-17 | — |
-| **上海泛亚航运** | **[智能调度岗](https://jinliqiuzhi.com/jobs/1213154.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 上海 | 2026-12-17 | — |
 | **青岛中远海运物流供应链** | **[石家庄分中心供应链运营管理](https://jinliqiuzhi.com/jobs/1211161.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 石家庄、青岛、南昌 | 2026-12-16 | — |
 | ↳ | **[大宗商品事业部供应链运营管理](https://jinliqiuzhi.com/jobs/1211160.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 青岛、石家庄、南昌 | 2026-12-16 | — |
 | **青岛中远海运集装箱运输** | **[单证操作岗](https://jinliqiuzhi.com/jobs/1211159.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 青岛 | 2026-12-16 | — |
@@ -117,10 +119,6 @@
 | **海南顺丰速运** | **[经营管理岗（网点负责人-校招）](https://jinliqiuzhi.com/jobs/1188907.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | — | 2026-12-02 | — |
 | **宁波梅东集装箱码头** | **[码头作业策划与组织](https://jinliqiuzhi.com/jobs/1188607.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 宁波 | 2026-12-02 | — |
 | **文晔领科投资** | **[Operation供应链运营管理（北京）](https://jinliqiuzhi.com/jobs/1187055.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 北京 | 2026-12-02 | — |
-| **三一集团** | **[交付供应管理专员](https://jinliqiuzhi.com/jobs/1191051.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | — | 2026-12-01 | — |
-| ↳ | **[交付供应管理专员](https://jinliqiuzhi.com/jobs/1191015.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | — | 2026-12-01 | — |
-| ↳ | **[物流交付专员（风电）](https://jinliqiuzhi.com/jobs/1191069.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 北京 | 2026-12-01 | — |
-| ↳ | **[物流交付专员（风电）](https://jinliqiuzhi.com/jobs/1191037.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E7%89%A9%E6%B5%81)** | 北京 | 2026-12-01 | — |
 
 ## 仓储
 
@@ -141,9 +139,6 @@
 | **国药集团新疆新特药业** | **[票据管理员](https://jinliqiuzhi.com/jobs/1194846.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E4%BB%93%E5%82%A8)** | 乌鲁木齐 | 2026-12-07 | — |
 | ↳ | **[票据管理员](https://jinliqiuzhi.com/jobs/1194757.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E4%BB%93%E5%82%A8)** | 乌鲁木齐 | 2026-12-07 | — |
 | **中国旅游集团** | **[仓管](https://jinliqiuzhi.com/jobs/1188598.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E4%BB%93%E5%82%A8)** | 宁波 | 2026-12-02 | — |
-| **深圳中远海运智慧供应链** | **[仓储管理岗](https://jinliqiuzhi.com/jobs/1184302.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E4%BB%93%E5%82%A8)** | 深圳 | 2026-12-02 | — |
-| **恒力石化** | **[储运操作员](https://jinliqiuzhi.com/jobs/1188521.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E4%BB%93%E5%82%A8)** | 大连 | 2026-12-01 | — |
-| **翰森制药** | **[体系仓储专员(J17094)](https://jinliqiuzhi.com/jobs/1189388.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_supply-chain_campus&utm_content=%E4%BB%93%E5%82%A8)** | 上海 | 2026-12-01 | — |
 
 ## 交通/运输
 
